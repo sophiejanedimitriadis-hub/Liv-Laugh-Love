@@ -1490,7 +1490,7 @@ footer p {
                         Old TikToks or screenshots ♡
                     </span>
 
-                    <img src="images/memory-tiktok.jpg"
+                    <img src="images/memory-tiktok.JPG"
                          alt="Our TikTok and Reels era"
                          onerror="this.style.display='none'">
 
@@ -1689,7 +1689,7 @@ const livCamPhotos = [
     ["gettingready.jpg", "Getting ready together"],
     ["wasaga.jpg", "Wasaga weekend"],
     ["us1.jpg", "Us ♡"],
-    ["us2.jpg", "More of us ♡"],
+    ["us2.JPG", "More of us ♡"],
     ["nightdrives.jpg", "Late night drives"]
 ];
 
@@ -1777,7 +1777,7 @@ window.addEventListener("load", livCamDisplay);
 
             <button class="ticket-photo tape"
                     onclick="openLightbox(
-                    'ticket-hoco.jpg',
+                    'hoco.jpg',
                     'Fall Homecoming')"
                     aria-label="View fall homecoming photograph">
 
@@ -1829,7 +1829,7 @@ window.addEventListener("load", livCamDisplay);
 
             <button class="ticket-photo tape"
                     onclick="openLightbox(
-                    'ticket-spring-hoco.jpg',
+                    'springhoco.JPG',
                     'Spring Hoco')"
                     aria-label="View spring homecoming photograph">
 
@@ -1839,7 +1839,7 @@ window.addEventListener("load", livCamDisplay);
                         Spring Hoco photo ♡
                     </span>
 
-                    <img src="images/springhoco.jpg"
+                    <img src="images/springhoco.JPG"
                          alt="Spring Hoco"
                          onerror="this.style.display='none'">
 
@@ -1884,7 +1884,7 @@ window.addEventListener("load", livCamDisplay);
 
             <button class="ticket-photo tape"
                     onclick="openLightbox(
-                    'ticket-grad.jpg',
+                    'grad2.JPG',
                     'The Grad Party')"
                     aria-label="View grad party photograph">
 
@@ -1936,7 +1936,7 @@ window.addEventListener("load", livCamDisplay);
 
             <button class="ticket-photo tape"
                     onclick="openLightbox(
-                    'ticket-summer.jpg',
+                    'summernights.jpg',
                     'Summer Functions')"
                     aria-label="View summer photograph">
 
@@ -1988,7 +1988,7 @@ window.addEventListener("load", livCamDisplay);
 
             <button class="ticket-photo tape"
                     onclick="openLightbox(
-                    'ticket-wasaga.jpg',
+                    'wasaga2.JPG',
                     'Wasaga Weekend')"
                     aria-label="View Wasaga Weekend photograph">
 
@@ -2066,7 +2066,7 @@ window.addEventListener("load", livCamDisplay);
                     Wine Nights ♡
                 </span>
 
-                <img src="images/wine.jpg"
+                <img src="images/wine.JPG"
                      alt="Wine Nights"
                      onerror="this.style.display='none'">
 
@@ -2088,7 +2088,7 @@ window.addEventListener("load", livCamDisplay);
                     Late-Night Dons ♡
                 </span>
 
-                <img src="images/dons.jpg"
+                <img src="images/dons.JPG"
                      alt="Late-Night Dons"
                      onerror="this.style.display='none'">
 
@@ -2110,7 +2110,7 @@ window.addEventListener("load", livCamDisplay);
                     Night Drives ♡
                 </span>
 
-                <img src="images/drives.jpg"
+                <img src="images/drives.JPG"
                      alt="Driving at Night"
                      onerror="this.style.display='none'">
 
@@ -2154,7 +2154,7 @@ window.addEventListener("load", livCamDisplay);
                     Sleepovers ♡
                 </span>
 
-                <img src="images/sleepovers.jpg"
+                <img src="images/sleepovers.JPG"
                      alt="Sleepovers"
                      onerror="this.style.display='none'">
 
@@ -2536,7 +2536,7 @@ function randomPhoto() {
 
 }
 
-updateCamera();
+livCamDisplay();
 
 /* CLICKABLE TICKET PHOTOGRAPHS */
 
@@ -2610,7 +2610,7 @@ for(let strip = 1; strip <= 2; strip++) {
 
         const number = (strip - 1) * 4 + frame;
 
-        const filename = "pic" + number + ".jpg";
+        const filename = "pic" + number + ".JPG";
 
         const placeholder =
             document.createElement("span");
