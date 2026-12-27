@@ -1,0 +1,4325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Soundtrack | Liv, Laugh, Love</title>
+
+<style>
+
+:root {
+    --pink: #FCE4EC;
+    --strawberry: #F6B9CF;
+    --rose: #E88EAE;
+    --berry: #B95078;
+    --matcha: #DCE8C8;
+    --cream: #FFF9F5;
+    --text: #71384E;
+    --dark: #913C60;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible, select:focus-visible {
+    outline: 3px solid var(--berry);
+    outline-offset: 4px;
+}
+
+/* ORIGINAL BANNER */
+
+.top-strip {
+    display: flex;
+    justify-content: space-between;
+    background: var(--matcha);
+    color: #526744;
+    padding: 10px 6%;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.banner {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 38px 20px 30px;
+    background-color: var(--strawberry);
+    background-image:
+        linear-gradient(90deg, #E88EAE 1px, transparent 1px),
+        linear-gradient(#E88EAE 1px, transparent 1px);
+    background-size: 24px 24px;
+    border-bottom: 1px solid var(--rose);
+}
+
+.title-paper {
+    position: relative;
+    background: var(--pink);
+    max-width: 790px;
+    margin: 12px auto;
+    padding: 25px 30px 22px;
+    transform: rotate(-1.5deg);
+    box-shadow: 4px 6px 0 #B9507820;
+    border: 1px solid #E7A0BA;
+}
+
+.title-paper::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: calc(50% - 65px);
+    width: 130px;
+    height: 29px;
+    background: #DCE8C8DD;
+    transform: rotate(4deg);
+    z-index: 2;
+}
+
+.banner h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(43px, 7vw, 88px);
+    font-style: italic;
+    font-weight: normal;
+    letter-spacing: -3px;
+    color: var(--dark);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.banner-subtitle {
+    font-size: 18px;
+    font-style: italic;
+    margin: 8px 0 0;
+}
+
+.banner-heart {
+    position: absolute;
+    font-size: 85px;
+    color: var(--pink);
+    transform: rotate(-20deg);
+    left: 5%;
+    top: 25px;
+}
+
+.banner-star {
+    position: absolute;
+    font-size: 65px;
+    color: var(--pink);
+    right: 6%;
+    top: 35px;
+    transform: rotate(12deg);
+}
+
+.banner-note {
+    font-size: 14px;
+    font-style: italic;
+    transform: rotate(2deg);
+    margin: 18px 0 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: var(--cream);
+    border-bottom: 1px solid var(--rose);
+    padding: 15px 10px;
+    gap: 10px 24px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 0;
+    border-bottom: 1px solid transparent;
+    transition: .2s;
+}
+
+nav a:hover,
+nav .active {
+    color: var(--berry);
+    border-bottom: 1px solid var(--berry);
+}
+
+/* GENERAL PAGE STYLING */
+
+.section {
+    padding: 75px 6%;
+    border-bottom: 1px solid #E7B9CA;
+}
+
+.inner {
+    max-width: 1080px;
+    margin: auto;
+}
+
+.pink {
+    background: var(--pink);
+}
+
+.green {
+    background: var(--matcha);
+}
+
+.cream {
+    background: var(--cream);
+}
+
+.gingham {
+    background-color: var(--cream);
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0 23px,
+            #F6B9CF45 23px 46px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 23px,
+            #F6B9CF45 23px 46px
+        );
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading h2 {
+    font-size: clamp(32px, 5vw, 51px);
+    font-style: italic;
+    font-weight: normal;
+    color: var(--dark);
+    margin: 10px 0;
+}
+
+.heading p {
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--berry);
+}
+
+.paper {
+    background: var(--cream);
+    border: 1px solid #E5B6C8;
+    padding: 28px;
+    box-shadow: 5px 6px 0 #71384E10;
+}
+
+.tape {
+    position: relative;
+}
+
+.tape::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: calc(50% - 42px);
+    width: 84px;
+    height: 25px;
+    background: #D8BF9DDD;
+    transform: rotate(-5deg);
+    z-index: 5;
+}
+
+.small-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.blank-lines {
+    min-height: 90px;
+    background: repeating-linear-gradient(
+        transparent 0 27px,
+        #E8B9CA 27px 28px
+    );
+    margin: 15px 0;
+}
+
+.image-space {
+    position: relative;
+    aspect-ratio: 1;
+    background: var(--pink);
+    overflow: hidden;
+    border: 1px solid #E7B9CA;
+}
+
+.image-space img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--berry);
+}
+
+.placeholder span {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.pill-button {
+    display: inline-block;
+    background: var(--berry);
+    color: white;
+    border: 1px solid var(--berry);
+    border-radius: 30px;
+    padding: 11px 23px;
+    font-size: 12px;
+    transition: .25s;
+}
+
+.pill-button:hover {
+    background: var(--dark);
+    transform: translateY(-2px);
+}
+
+.outline-button {
+    background: var(--cream);
+    color: var(--dark);
+    border: 1px solid var(--rose);
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: .2s;
+}
+
+.outline-button:hover {
+    background: var(--pink);
+}
+
+.center {
+    text-align: center;
+}
+
+/* PAGE INTRO */
+
+.soundtrack-intro {
+    padding: 60px 6% 70px;
+    text-align: center;
+    background: var(--cream);
+    overflow: hidden;
+}
+
+.chapter {
+    display: inline-block;
+    background: var(--matcha);
+    color: #526744;
+    padding: 9px 18px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.soundtrack-intro h2 {
+    font-size: clamp(40px, 7vw, 76px);
+    font-weight: normal;
+    font-style: italic;
+    color: var(--dark);
+    margin: 25px 0 12px;
+}
+
+.soundtrack-intro > p {
+    font-style: italic;
+    font-size: 18px;
+}
+
+.hero-record {
+    position: relative;
+    width: min(570px, 95%);
+    aspect-ratio: 1.65;
+    margin: 55px auto 30px;
+}
+
+.vinyl {
+    position: relative;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #252125 0px,
+        #252125 4px,
+        #51454D 5px,
+        #292329 6px
+    );
+    box-shadow: 3px 5px 12px #25131E35;
+}
+
+.hero-vinyl {
+    position: absolute;
+    width: 60%;
+    aspect-ratio: 1;
+    top: 0;
+    right: 0;
+    animation: spin 25s linear infinite;
+}
+
+.vinyl-label {
+    position: absolute;
+    width: 32%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--matcha);
+    top: 34%;
+    left: 34%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 10px;
+    font-style: italic;
+    color: var(--dark);
+    border: 1px solid #B8CBA4;
+}
+
+.vinyl-label::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #252125;
+    top: calc(50% - 3px);
+    left: calc(50% - 3px);
+}
+
+.vinyl-label span {
+    margin: 7px 0;
+}
+
+.hero-sleeve {
+    position: absolute;
+    left: 2%;
+    top: 0;
+    width: 60%;
+    aspect-ratio: 1;
+    background: var(--strawberry);
+    padding: 5%;
+    border: 1px solid var(--rose);
+    box-shadow: 7px 9px 0 var(--matcha),
+                8px 12px 20px #71384E25;
+    transform: rotate(-5deg);
+}
+
+.hero-sleeve .image-space {
+    aspect-ratio: 1.65;
+}
+
+.hero-sleeve h3 {
+    font-size: clamp(16px, 3.5vw, 35px);
+    font-style: italic;
+    font-weight: normal;
+    margin: 15px 0 6px;
+}
+
+.hero-sleeve p {
+    font-size: clamp(7px, 1.2vw, 10px);
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.hero-caption {
+    font-size: 13px !important;
+    font-style: italic;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 01 — RECORD COLLECTION */
+
+.record-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.record-card {
+    text-align: center;
+}
+
+.record-display {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.15;
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+.record-display .vinyl {
+    position: absolute;
+    width: 83%;
+    aspect-ratio: 1;
+    right: 0;
+    top: 0;
+    transition: .6s ease;
+}
+
+.album-cover {
+    position: absolute;
+    width: 83%;
+    aspect-ratio: 1;
+    top: 0;
+    left: 0;
+    background: var(--pink);
+    padding: 8px;
+    border: 1px solid var(--rose);
+    box-shadow: 4px 5px 0 #71384E18;
+    transition: .4s;
+}
+
+.record-card:nth-child(even) .album-cover {
+    background: var(--matcha);
+}
+
+.record-display:hover .vinyl,
+.record-display:focus-visible .vinyl {
+    transform: translateX(15%) rotate(35deg);
+}
+
+.record-display:hover .album-cover {
+    transform: rotate(-4deg);
+}
+
+.album-cover .image-space {
+    width: 100%;
+    height: 100%;
+}
+
+.record-card h3 {
+    font-size: 20px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 16px 0 6px;
+}
+
+.record-card p {
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.record-card .small-label {
+    color: var(--berry);
+    font-size: 9px;
+}
+
+.record-details {
+    margin: 35px auto 0;
+    max-width: 700px;
+    text-align: center;
+}
+
+.record-details h3 {
+    font-size: 27px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 8px 0;
+}
+
+.record-details p {
+    line-height: 1.7;
+}
+
+/* 02 — SONGS THAT REMIND ME OF YOU */
+
+.song-letter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.song-letter {
+    position: relative;
+    padding: 25px;
+    background: var(--cream);
+    border: 1px solid #E7B9CA;
+    box-shadow: 6px 7px 0 #B9507815;
+}
+
+.song-letter:first-child {
+    transform: rotate(-1.5deg);
+}
+
+.song-letter:last-child {
+    transform: rotate(1.5deg);
+}
+
+.song-letter .image-space {
+    aspect-ratio: 1.7;
+}
+
+.song-letter h3 {
+    font-size: 27px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 20px 0 5px;
+}
+
+.song-letter p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.song-letter .artist {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.artist-note {
+    max-width: 760px;
+    margin: 45px auto 0;
+    text-align: center;
+    font-style: italic;
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+/* 03 — MEMORY SOUNDTRACKS */
+
+.memory-album-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.memory-album {
+    background: var(--cream);
+    border: 1px solid #E7B9CA;
+    padding: 22px;
+    box-shadow: 5px 6px 0 #B8CBA4;
+}
+
+.memory-album:nth-child(odd) {
+    transform: rotate(-1deg);
+}
+
+.memory-album:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.memory-cover {
+    position: relative;
+}
+
+.memory-cover .image-space {
+    aspect-ratio: 2;
+}
+
+.volume-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--cream);
+    padding: 7px 12px;
+    z-index: 3;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.memory-album h3 {
+    font-size: 26px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 20px 0 5px;
+}
+
+.memory-caption {
+    font-size: 13px;
+    font-style: italic;
+    margin: 8px 0 20px;
+}
+
+.track-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+    counter-reset: tracks;
+}
+
+.track-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #E9C9D5;
+    font-size: 14px;
+    counter-increment: tracks;
+}
+
+.track-list li::before {
+    content: counter(tracks, decimal-leading-zero);
+    font-size: 10px;
+    color: var(--berry);
+}
+
+.track-list li a {
+    margin-left: auto;
+    font-size: 16px;
+    color: var(--berry);
+}
+
+.track-list li a:hover {
+    color: var(--dark);
+}
+
+.memory-album:last-child {
+    grid-column: 1 / -1;
+    max-width: 520px;
+    width: 100%;
+    justify-self: center;
+}
+
+/* 04 — MUSICAL DNA */
+
+.dna-profile {
+    background: var(--cream);
+    border: 1px solid #B8CBA4;
+    padding: 35px;
+    box-shadow: 7px 8px 0 #A7BE9160;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #B8CBA4;
+}
+
+.profile-picture {
+    width: 110px;
+    flex-shrink: 0;
+}
+
+.profile-picture .image-space {
+    border-radius: 50%;
+}
+
+.profile-top h3 {
+    font-size: 35px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 7px 0;
+}
+
+.profile-top p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.artist-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.artist-card {
+    text-align: center;
+}
+
+.artist-card .image-space {
+    border-radius: 50%;
+    border: 3px solid var(--matcha);
+    transition: .3s;
+}
+
+.artist-card:hover .image-space {
+    transform: rotate(-6deg) scale(1.04);
+}
+
+.artist-card h4 {
+    font-weight: normal;
+    font-size: 14px;
+    margin: 12px 0 0;
+}
+
+.genre-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 30px;
+}
+
+.genre-tags span {
+    padding: 10px 17px;
+    border: 1px solid #B8CBA4;
+    background: var(--matcha);
+    color: #526744;
+    font-size: 12px;
+    border-radius: 25px;
+}
+
+.genre-tags span:last-child {
+    background: var(--pink);
+    border-color: var(--rose);
+    color: var(--dark);
+}
+
+.dna-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #D5DFC7;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.dna-row span:first-child {
+    color: #526744;
+}
+
+.dna-row span:last-child {
+    text-align: right;
+}
+
+.sophie-note {
+    max-width: 730px;
+    margin: 45px auto 0;
+    transform: rotate(-1deg);
+    text-align: center;
+    line-height: 1.9;
+}
+
+.sophie-note h3 {
+    font-size: 27px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 5px 0 15px;
+}
+
+/* 05 — LIV FM RADIO */
+
+.radio-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.radio {
+    position: relative;
+    padding-top: 65px;
+    max-width: 560px;
+    width: 100%;
+    margin: auto;
+}
+
+.radio-handle {
+    position: absolute;
+    width: 52%;
+    height: 95px;
+    top: 0;
+    left: 24%;
+    border: 12px solid var(--dark);
+    border-radius: 25px;
+}
+
+.antenna {
+    position: absolute;
+    height: 110px;
+    width: 5px;
+    background: #A68A97;
+    right: 12%;
+    top: -35px;
+    transform: rotate(37deg);
+    transform-origin: bottom;
+    border-radius: 5px;
+}
+
+.antenna::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #A68A97;
+}
+
+.radio-body {
+    position: relative;
+    background: linear-gradient(145deg, #FAD0DF, #ECA2BF);
+    border: 2px solid var(--berry);
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 9px 0 #C97798,
+                8px 15px 20px #71384E20;
+}
+
+.radio-screen {
+    background: var(--cream);
+    border: 2px solid var(--berry);
+    border-radius: 6px;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: inset 0 3px 5px #71384E15;
+}
+
+.radio-screen h3 {
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+.radio-frequency {
+    font-size: 34px;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+.radio-station-name {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.radio-bottom {
+    display: grid;
+    grid-template-columns: 1fr 125px;
+    align-items: center;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.speaker {
+    height: 135px;
+    border: 1px solid #C97798;
+    border-radius: 8px;
+    background: repeating-linear-gradient(
+        0deg,
+        #B95078 0 3px,
+        transparent 3px 9px
+    );
+}
+
+.dial-area {
+    text-align: center;
+}
+
+.radio-dial {
+    width: 105px;
+    height: 105px;
+    background: var(--matcha);
+    border: 3px solid #809B68;
+    border-radius: 50%;
+    position: relative;
+    margin: auto;
+    box-shadow: 3px 5px 0 #71384E20,
+                inset 0 0 0 7px #E8EFDC;
+    transition: transform .45s;
+}
+
+.radio-dial::before {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 30px;
+    border-radius: 3px;
+    background: #526744;
+    left: calc(50% - 2.5px);
+    top: 12px;
+}
+
+.radio-dial::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #526744;
+    border-radius: 50%;
+    top: calc(50% - 5px);
+    left: calc(50% - 5px);
+}
+
+.dial-area p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin: 12px 0 0;
+}
+
+.radio-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.radio-controls button {
+    border: 1px solid var(--berry);
+    background: var(--cream);
+    color: var(--dark);
+    border-radius: 25px;
+    padding: 9px 18px;
+}
+
+.station-select {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    color: var(--text);
+    padding: 10px;
+}
+
+.radio-tracklist {
+    min-height: 300px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    padding: 30px;
+}
+
+.radio-tracklist h3 {
+    font-size: 28px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.radio-tracklist .small-label {
+    color: var(--berry);
+}
+
+.radio-tracklist > p {
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.radio-link {
+    margin-top: 20px;
+}
+
+/* 06 — THE LISTENING ROOM */
+
+.listening-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.turntable {
+    background: #B8CBA4;
+    border: 2px solid #809B68;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 9px 0 #809B68,
+                8px 13px 20px #52674425;
+}
+
+.turntable-top {
+    position: relative;
+    background: var(--matcha);
+    border: 1px solid #809B68;
+    border-radius: 7px;
+    aspect-ratio: 1.35;
+    overflow: hidden;
+}
+
+.platter {
+    position: absolute;
+    width: 70%;
+    aspect-ratio: 1;
+    top: 5%;
+    left: 4%;
+    border-radius: 50%;
+    background: #809B68;
+    padding: 8px;
+}
+
+.player-record {
+    width: 100%;
+    height: 100%;
+    animation: spin 8s linear infinite;
+    animation-play-state: paused;
+}
+
+.player-record.spinning {
+    animation-play-state: running;
+}
+
+.player-record .vinyl-label {
+    background: var(--strawberry);
+}
+
+.tonearm-base {
+    position: absolute;
+    width: 12%;
+    aspect-ratio: 1;
+    background: #A7BE91;
+    border: 2px solid #526744;
+    border-radius: 50%;
+    top: 7%;
+    right: 5%;
+}
+
+.tonearm {
+    position: absolute;
+    width: 35%;
+    height: 75%;
+    top: 10%;
+    right: 9%;
+    transform-origin: 95% 5%;
+    transform: rotate(-22deg);
+    transition: transform .7s ease;
+}
+
+.tonearm.playing {
+    transform: rotate(0deg);
+}
+
+.power-light {
+    position: absolute;
+    bottom: 8%;
+    right: 6%;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #526744;
+}
+
+.power-light span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #A7BE91;
+    border: 1px solid #526744;
+}
+
+.power-light.on span {
+    background: var(--berry);
+    box-shadow: 0 0 8px var(--rose);
+}
+
+.turntable-brand {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #526744;
+}
+
+.now-playing {
+    text-align: center;
+    padding: 30px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+}
+
+.now-playing h3 {
+    font-size: 30px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 15px 0 8px;
+}
+
+.now-playing p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.player-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.player-controls button {
+    border: 1px solid var(--rose);
+    background: var(--pink);
+    color: var(--dark);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 17px;
+}
+
+.player-controls .play-button {
+    width: 65px;
+    height: 65px;
+    font-size: 25px;
+    background: var(--berry);
+    color: white;
+}
+
+.player-controls button:hover {
+    transform: scale(1.06);
+}
+
+.player-status {
+    font-size: 11px !important;
+    color: var(--berry);
+}
+
+.listening-tracklist {
+    margin: 35px auto;
+    max-width: 800px;
+}
+
+.listening-tracklist h3 {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 25px;
+}
+
+.player-track {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-bottom: 1px solid #E7B9CA;
+    background: var(--cream);
+    text-align: left;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.player-track.active {
+    background: var(--matcha);
+}
+
+.player-track:hover {
+    background: var(--pink);
+}
+
+.player-track .track-number {
+    font-size: 10px;
+    color: var(--berry);
+}
+
+.player-track .track-artist {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+.spotify-corner {
+    margin: 65px auto 0;
+    max-width: 850px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    padding: 30px;
+}
+
+.spotify-corner h3 {
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 5px 0 12px;
+}
+
+.spotify-corner > p {
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.spotify-playlists {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.playlist-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--pink);
+    border: 1px solid var(--rose);
+    padding: 12px;
+    text-align: left;
+    color: var(--text);
+    font-size: 13px;
+    transition: .2s;
+}
+
+.playlist-button:hover,
+.playlist-button.active {
+    background: var(--matcha);
+    border-color: #A7BE91;
+}
+
+.mini-record {
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        #252125 0 3px,
+        #51454D 4px,
+        #252125 5px
+    );
+    flex-shrink: 0;
+    position: relative;
+}
+
+.mini-record::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    background: var(--strawberry);
+    border-radius: 50%;
+}
+
+.playlist-button small {
+    display: block;
+    font-size: 10px;
+    margin-top: 4px;
+    opacity: .75;
+}
+
+.spotify-embed {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+/* 07 — MUSIC QUIZ */
+
+.quiz-container {
+    max-width: 740px;
+    margin: auto;
+    padding: 35px;
+    background: var(--cream);
+    border: 1px solid #B8CBA4;
+    box-shadow: 7px 8px 0 #A7BE9170;
+}
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.progress-track {
+    height: 7px;
+    background: var(--pink);
+    border-radius: 20px;
+    margin: 20px 0 30px;
+    overflow: hidden;
+}
+
+.quiz-progress {
+    height: 100%;
+    width: 0;
+    background: var(--berry);
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.quiz-question {
+    font-size: 27px;
+    font-weight: normal;
+    font-style: italic;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 12px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--cream);
+    color: var(--text);
+    border: 1px solid #E7B9CA;
+    padding: 16px;
+    text-align: left;
+    font-size: 15px;
+    transition: .2s;
+}
+
+.quiz-option:not(:disabled):hover {
+    background: var(--pink);
+    transform: translateX(4px);
+}
+
+.quiz-option.correct {
+    background: var(--matcha);
+    border-color: #809B68;
+}
+
+.quiz-option.incorrect {
+    background: #F6B9CF;
+    border-color: var(--berry);
+}
+
+.quiz-option:disabled {
+    cursor: default;
+}
+
+.option-letter {
+    font-size: 11px;
+    color: var(--berry);
+}
+
+.quiz-feedback {
+    min-height: 55px;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 15px 0;
+}
+
+.quiz-next {
+    width: 100%;
+}
+
+.quiz-next:disabled {
+    opacity: .45;
+    cursor: default;
+}
+
+.quiz-result {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.quiz-result h3 {
+    font-size: 37px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.result-score {
+    font-size: 70px;
+    color: var(--berry);
+    margin: 15px 0;
+}
+
+.quiz-result p {
+    line-height: 1.8;
+}
+
+/* 08 — LIV WRAPPED */
+
+.wrapped-section {
+    background: #71384E;
+    color: var(--cream);
+}
+
+.wrapped-section .heading h2 {
+    color: var(--pink);
+}
+
+.wrapped-section .eyebrow {
+    color: var(--strawberry);
+}
+
+.wrapped-card {
+    position: relative;
+    max-width: 460px;
+    min-height: 600px;
+    margin: auto;
+    border: 1px solid #FFFFFF40;
+    padding: 25px;
+    overflow: hidden;
+    transition: background .4s, color .4s;
+    box-shadow: 10px 12px 0 #351D2950;
+}
+
+.wrapped-decoration {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: .2;
+}
+
+.decoration-one {
+    width: 230px;
+    height: 230px;
+    background: var(--rose);
+    top: -90px;
+    right: -75px;
+}
+
+.decoration-two {
+    width: 180px;
+    height: 180px;
+    background: var(--berry);
+    bottom: -70px;
+    left: -55px;
+}
+
+.wrapped-bars {
+    display: flex;
+    gap: 5px;
+    position: relative;
+    z-index: 2;
+}
+
+.wrapped-bar {
+    height: 4px;
+    flex: 1;
+    background: currentColor;
+    opacity: .2;
+    border-radius: 10px;
+}
+
+.wrapped-bar.filled {
+    opacity: 1;
+}
+
+.wrapped-header {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin: 25px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.wrapped-content {
+    position: relative;
+    min-height: 405px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.wrapped-content.animate {
+    animation: slideIn .4s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wrapped-art {
+    width: 160px;
+    margin: 0 auto 25px;
+}
+
+.wrapped-art .image-space {
+    border: 4px solid #FFF9F5;
+    box-shadow: 5px 6px 0 #71384E25;
+    transform: rotate(-4deg);
+}
+
+.wrapped-symbol {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.wrapped-category {
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    text-transform: uppercase;
+}
+
+.wrapped-answer {
+    font-size: clamp(33px, 6vw, 48px);
+    font-style: italic;
+    font-weight: normal;
+    margin: 15px 0;
+    line-height: 1.15;
+}
+
+.wrapped-description {
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.7;
+    max-width: 280px;
+}
+
+.wrapped-controls {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.wrapped-controls button {
+    border: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.wrapped-controls button:disabled {
+    opacity: .3;
+    cursor: default;
+}
+
+.wrapped-controls span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.wrapped-extra {
+    max-width: 650px;
+    margin: 45px auto 0;
+    background: var(--cream);
+    color: var(--text);
+    padding: 25px;
+    border: 1px solid var(--rose);
+}
+
+.wrapped-extra h3 {
+    font-weight: normal;
+    font-style: italic;
+    font-size: 25px;
+    margin: 0 0 20px;
+}
+
+.wrapped-disclaimer {
+    text-align: center;
+    font-style: italic;
+    font-size: 12px;
+    margin: 30px 0 0;
+}
+
+/* CLOSING */
+
+.closing {
+    padding: 80px 20px;
+    text-align: center;
+    background: var(--cream);
+}
+
+.closing-heart {
+    color: var(--berry);
+    font-size: 45px;
+}
+
+.closing blockquote {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: clamp(23px, 4vw, 34px);
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--dark);
+}
+
+.closing p {
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.next-chapter {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--matcha);
+    color: #526744;
+    border: 1px solid #B8CBA4;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.next-chapter:hover {
+    background: var(--pink);
+    color: var(--dark);
+    border-color: var(--rose);
+}
+
+/* ORIGINAL FOOTER */
+
+footer {
+    text-align: center;
+    background: var(--pink);
+    border-top: 1px solid var(--rose);
+    padding: 28px 20px;
+}
+
+.footer-title {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 27px;
+    margin: 0 0 10px;
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 6px 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+
+    .banner-heart,
+    .banner-star {
+        font-size: 35px;
+    }
+
+    .banner-heart {
+        left: 1%;
+    }
+
+    .banner-star {
+        right: 1%;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .record-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .artist-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .radio-layout,
+    .listening-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .radio-layout {
+        gap: 40px;
+    }
+
+    .turntable {
+        max-width: 550px;
+        width: 100%;
+        margin: auto;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .song-letter-grid,
+    .memory-album-grid,
+    .spotify-playlists {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-album:last-child {
+        grid-column: auto;
+    }
+
+    .song-letter,
+    .memory-album {
+        transform: none !important;
+    }
+
+    .dna-profile,
+    .quiz-container,
+    .spotify-corner {
+        padding: 20px;
+    }
+
+    .profile-picture {
+        width: 75px;
+    }
+
+    .profile-top {
+        gap: 15px;
+    }
+
+    .profile-top h3 {
+        font-size: 25px;
+    }
+
+    .radio-bottom {
+        grid-template-columns: 1fr 90px;
+        gap: 15px;
+    }
+
+    .radio-dial {
+        width: 80px;
+        height: 80px;
+    }
+
+    .radio-dial::before {
+        height: 22px;
+    }
+
+    .speaker {
+        height: 100px;
+    }
+
+    .wrapped-card {
+        min-height: 560px;
+    }
+
+    .wrapped-content {
+        min-height: 370px;
+    }
+
+    .hero-sleeve h3 {
+        margin-top: 9px;
+    }
+
+    .hero-sleeve p {
+        letter-spacing: 1px;
+    }
+
+    .hero-record {
+        margin-top: 35px;
+    }
+
+    .player-track {
+        gap: 8px;
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .top-strip {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .banner h1 {
+        letter-spacing: -1px;
+    }
+
+    .title-paper {
+        padding: 22px 10px;
+    }
+
+    .banner-subtitle {
+        font-size: 15px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ORIGINAL BANNER -->
+
+<div class="top-strip">
+    <span>Vol. 01 — The Christmas Edition</span>
+    <span>December 2026 ♡</span>
+</div>
+
+<header class="banner">
+
+    <span class="banner-heart">♡</span>
+    <span class="banner-star">✧</span>
+
+    <div class="title-paper">
+        <h1>Liv, Laugh, Love</h1>
+        <p class="banner-subtitle">
+            A collection of all things Liv.
+        </p>
+    </div>
+
+    <p class="banner-note">
+        Special edition — one of one ♡
+    </p>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="encyclopedia.html">The Encyclopedia</a>
+    <a href="memories.html">Memories</a>
+    <a href="times.html">The Liv Times</a>
+    <a href="reasons.html">Reasons to Love Liv</a>
+    <a class="active" href="soundtrack.html">Soundtrack</a>
+    <a href="letter.html">A Letter</a>
+</nav>
+
+<main>
+
+<!-- PAGE INTRO -->
+
+<section class="soundtrack-intro">
+
+    <span class="chapter">CHAPTER 05 — ON REPEAT</span>
+
+    <h2>Life Sounds Better With You</h2>
+
+    <p>Every good friendship deserves a soundtrack.</p>
+
+    <div class="hero-record">
+
+        <div class="vinyl hero-vinyl">
+            <div class="vinyl-label">
+                <span>Sophie &amp; Liv</span>
+                <span>SIDE A ♡</span>
+            </div>
+        </div>
+
+        <div class="hero-sleeve tape">
+
+            <div class="image-space">
+                <div class="placeholder">
+                    <span>♡</span>
+                    SOPHIE &amp; LIV
+                </div>
+                <img src="images/5.jpg"
+                     alt="Sophie and Liv"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <h3>The Liv Sessions</h3>
+
+            <p>CHRISTMAS EDITION · 2026</p>
+
+        </div>
+
+    </div>
+
+    <p class="hero-caption">
+        A limited-edition record, made exclusively for Liv.
+    </p>
+
+</section>
+
+<!-- 01 — THE LIV RECORD COLLECTION -->
+
+<!-- 01 — THE LIV RECORD COLLECTION -->
+
+<section class="section gingham">
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 01</span>
+        <h2>The Liv Record Collection</h2>
+        <p>Inside Olivia Kryk's record store.</p>
+    </div>
+
+    <div class="record-grid">
+
+        <article class="record-card">
+
+            <button class="record-display"
+                    onclick="showRecord(0)"
+                    aria-label="View K.I.D.S.">
+
+                <div class="vinyl">
+                    <div class="vinyl-label">
+                        <span>K.I.D.S.</span>
+                        <span>2010</span>
+                    </div>
+                </div>
+
+                <div class="album-cover">
+                    <div class="image-space">
+                        <div class="placeholder">
+                            <span>♫</span>
+                            K.I.D.S.
+                        </div>
+                        <img src="images/album-kids.jpg"
+                             alt="K.I.D.S. by Mac Miller"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+            </button>
+
+            <h3>K.I.D.S.</h3>
+            <p>Mac Miller · 2010</p>
+            <p class="small-label">A MUTUAL FAVOURITE</p>
+
+        </article>
+
+        <article class="record-card">
+
+            <button class="record-display"
+                    onclick="showRecord(1)"
+                    aria-label="View LONG.LIVE.A$AP">
+
+                <div class="vinyl">
+                    <div class="vinyl-label">
+                        <span>A$AP</span>
+                        <span>2013</span>
+                    </div>
+                </div>
+
+                <div class="album-cover">
+                    <div class="image-space">
+                        <div class="placeholder">
+                            <span>♫</span>
+                            LONG.LIVE.A$AP
+                        </div>
+                        <img src="images/album-favourite.jpg"
+                             alt="LONG.LIVE.A$AP by A$AP Rocky"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+            </button>
+
+            <h3>LONG.LIVE.A$AP</h3>
+            <p>A$AP Rocky · 2013</p>
+            <p class="small-label">HER NUMBER ONE</p>
+
+        </article>
+
+        <article class="record-card">
+
+            <button class="record-display"
+                    onclick="showRecord(2)"
+                    aria-label="View Thriller">
+
+                <div class="vinyl">
+                    <div class="vinyl-label">
+                        <span>Thriller</span>
+                        <span>1982</span>
+                    </div>
+                </div>
+
+                <div class="album-cover">
+                    <div class="image-space">
+                        <div class="placeholder">
+                            <span>♫</span>
+                            THRILLER
+                        </div>
+                        <img src="images/album-no-skip.jpg"
+                             alt="Thriller by Michael Jackson"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+            </button>
+
+            <h3>Thriller</h3>
+            <p>Michael Jackson · 1982</p>
+            <p class="small-label">FROM START TO FINISH</p>
+
+        </article>
+
+        <article class="record-card">
+
+            <button class="record-display"
+                    onclick="showRecord(3)"
+                    aria-label="View Single Housewife">
+
+                <div class="vinyl">
+                    <div class="vinyl-label">
+                        <span>Tate</span>
+                        <span>McRae</span>
+                    </div>
+                </div>
+
+                <div class="album-cover">
+                    <div class="image-space">
+                        <div class="placeholder">
+                            <span>♫</span>
+                            SINGLE HOUSEWIFE
+                        </div>
+                        <img src="images/album-cover-favourite.jpg"
+                             alt="Single Housewife by Tate McRae"
+                             onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+            </button>
+
+            <h3>Single Housewife</h3>
+            <p>Tate McRae</p>
+            <p class="small-label">
+                HER FAVOURITE SINGLE THIS YEAR
+            </p>
+
+        </article>
+
+    </div>
+
+    <div class="record-details paper tape"
+         id="recordDetails"
+         aria-live="polite">
+
+        <span class="small-label">
+            FROM THE RECORD COLLECTION
+        </span>
+
+        <h3>Pick a Record</h3>
+
+        <p>Click on an album to take a closer look.</p>
+
+    </div>
+
+</div>
+</section>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    Object.assign(records[1], {
+        title: "LONG.LIVE.A$AP",
+        artist: "A$AP Rocky · 2013",
+        description: "Liv's favourite album.",
+        songs: [],
+        link: spotifySearch("LONG.LIVE.A$AP", "A$AP Rocky")
+    });
+
+    Object.assign(records[2], {
+        title: "Thriller",
+        artist: "Michael Jackson · 1982",
+        description: "Liv's no-skip record, from start to finish.",
+        songs: [],
+        link: spotifySearch("Thriller", "Michael Jackson")
+    });
+
+    Object.assign(records[3], {
+        title: "Single Housewife",
+        artist: "Tate McRae · 2026",
+        description: "Liv's favourite single of 2026.",
+        songs: [],
+        link: spotifySearch("Single Housewife", "Tate McRae")
+    });
+
+});
+
+</script>
+<!-- 02 — SONGS THAT REMIND ME OF YOU -->
+
+<section class="section pink">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 02</span>
+        <h2>Songs That Remind Me of You</h2>
+        <p>Some songs just sound like you.</p>
+    </div>
+
+    <div class="song-letter-grid">
+
+        <article class="song-letter tape">
+
+            <div class="image-space">
+                <div class="placeholder">
+                    <span>☼</span>
+                    ALBUM ART OR SUMMER PHOTO
+                </div>
+                <img src="images/new.jpeg"
+                     alt="You Get What You Give"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <h3>You Get What You Give</h3>
+
+            <p class="artist">New Radicals</p>
+
+            <p>
+                This song feels like a warm summer day when
+                there's absolutely nothing to stress about.
+                Just pure dopamine. That's what being around
+                you feels like.
+            </p>
+
+            <a class="pill-button"
+               href="https://open.spotify.com/search/You%20Get%20What%20You%20Give%20New%20Radicals"
+               target="_blank"
+               rel="noopener noreferrer">
+                ♫ Listen on Spotify
+            </a>
+
+        </article>
+
+        <article class="song-letter tape">
+
+            <div class="image-space">
+                <div class="placeholder">
+                    <span>♡</span>
+                    ALBUM ART OR MEMORY
+                </div>
+                <img src="images/sza.JPG"
+                     alt="Julia by SZA"
+                     onerror="this.style.display='none'">
+            </div>
+
+            <h3>Julia</h3>
+
+            <p class="artist">SZA</p>
+
+            <p>
+                This reminds me of when school finally became
+                somewhere I actually wanted to be. Having
+                people who made it worth going, having fun
+                at lunch and driving around feeling so free.
+                It reminds me of that entire era of our lives.
+            </p>
+
+            <a class="pill-button"
+               href="https://open.spotify.com/search/Julia%20SZA"
+               target="_blank"
+               rel="noopener noreferrer">
+                ♫ Listen on Spotify
+            </a>
+
+        </article>
+
+    </div>
+
+    <div class="artist-note">
+
+        <span class="small-label">
+            ARTISTS I'LL ALWAYS ASSOCIATE WITH YOU
+        </span>
+
+        <p>
+            Anything Mac Miller, George Michael,
+            A$AP Rocky or One Direction will always
+            make me think of you.
+        </p>
+
+        <!-- Add more songs that remind you of Liv here. -->
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 03 — THE SOUNDTRACK TO OUR MEMORIES -->
+
+<section class="section cream">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 03</span>
+        <h2>The Soundtrack to Our Memories</h2>
+        <p>If our memories came with a play button.</p>
+    </div>
+
+    <div class="memory-album-grid">
+
+        <article class="memory-album">
+
+            <div class="memory-cover">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>☼</span>
+                        WASAGA PHOTO
+                    </div>
+                    <img src="images/wasaga5.JPG"
+                         alt="Our Wasaga weekend"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <span class="volume-label">VOL. 01</span>
+
+            </div>
+
+            <h3>Wasaga</h3>
+
+            <p class="memory-caption">
+                Four days I'd do all over again.
+            </p>
+
+            <div class="blank-lines">
+                <!-- Add Wasaga songs here. -->
+            </div>
+
+        </article>
+
+        <article class="memory-album">
+
+            <div class="memory-cover">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>☼</span>
+                        SUMMER PHOTO
+                    </div>
+                    <img src="images/summerpic.JPG"
+                         alt="Last summer together"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <span class="volume-label">VOL. 02</span>
+
+            </div>
+
+            <h3>Last Summer</h3>
+
+            <p class="memory-caption">Take me back.</p>
+
+            <ol class="track-list" id="summerTracks"></ol>
+
+        </article>
+
+        <article class="memory-album">
+
+            <div class="memory-cover">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>♡</span>
+                        GETTING READY PHOTO
+                    </div>
+                    <img src="images/pregame.jpg"
+                         alt="Getting ready together"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <span class="volume-label">VOL. 03</span>
+
+            </div>
+
+            <h3>Getting Ready &amp; Pregaming</h3>
+
+            <p class="memory-caption">
+                The night starts before we even leave the house.
+            </p>
+
+            <ol class="track-list" id="pregameTracks"></ol>
+
+        </article>
+
+        <article class="memory-album">
+
+            <div class="memory-cover">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>☾</span>
+                        NIGHT DRIVE PHOTO
+                    </div>
+                    <img src="images/nightdrives2.jpg"
+                         alt="Driving around at night"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <span class="volume-label">VOL. 04</span>
+
+            </div>
+
+            <h3>Night Drives</h3>
+
+            <p class="memory-caption">
+                Nowhere we needed to be.
+            </p>
+
+            <ol class="track-list" id="nightTracks"></ol>
+
+            <div class="blank-lines">
+                <!-- Add more night drive songs here. -->
+            </div>
+
+        </article>
+
+        <article class="memory-album">
+
+            <div class="memory-cover">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>♫</span>
+                        SINGING TOGETHER
+                    </div>
+                    <img src="images/singing.jpg"
+                         alt="Singing together"
+                         onerror="this.style.display='none'">
+                </div>
+
+                <span class="volume-label">VOL. 05</span>
+
+            </div>
+
+            <h3>Songs We Always Sing Together</h3>
+
+            <div class="blank-lines">
+                <!-- Add your favourite songs to sing here. -->
+            </div>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 04 — LIV'S MUSICAL DNA -->
+
+<section class="section green">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 04</span>
+        <h2>Liv's Musical DNA</h2>
+        <p>The girl with a playlist for literally everything.</p>
+    </div>
+
+    <div class="dna-profile">
+
+        <div class="profile-top">
+
+            <div class="profile-picture">
+
+                <div class="image-space">
+                    <div class="placeholder">
+                        <span>♡</span>
+                        LIV
+                    </div>
+                    <img src="images/profile.jpg"
+                         alt="Olivia Kryk"
+                         onerror="this.style.display='none'">
+                </div>
+
+            </div>
+
+            <div>
+                <span class="small-label">
+                    THE OFFICIAL MUSIC PROFILE
+                </span>
+                <h3>Olivia Kryk</h3>
+                <p>Professional playlist curator.</p>
+            </div>
+
+        </div>
+
+        <p class="small-label" style="margin-top:30px;">
+            FAVOURITE ARTISTS
+        </p>
+
+        <div class="artist-grid">
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">A$AP</div>
+                    <img src="images/artist-asap.jpg"
+                         alt="A$AP Rocky"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>A$AP Rocky</h4>
+            </article>
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">MAC</div>
+                    <img src="images/artist-mac.jpg"
+                         alt="Mac Miller"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>Mac Miller</h4>
+            </article>
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">GM</div>
+                    <img src="images/artist-george.jpg"
+                         alt="George Michael"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>George Michael</h4>
+            </article>
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">1D</div>
+                    <img src="images/artist-onedirection.jpg"
+                         alt="One Direction"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>One Direction</h4>
+            </article>
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">LDR</div>
+                    <img src="images/artist-lana.jpg"
+                         alt="Lana Del Rey"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>Lana Del Rey</h4>
+            </article>
+
+            <article class="artist-card">
+                <div class="image-space">
+                    <div class="placeholder">DRAKE</div>
+                    <img src="images/artist-drake.jpg"
+                         alt="Drake"
+                         onerror="this.style.display='none'">
+                </div>
+                <h4>Drake</h4>
+            </article>
+
+        </div>
+
+        <p class="small-label">GENRES IN ROTATION</p>
+
+        <div class="genre-tags">
+            <span>Oldies</span>
+            <span>Rap</span>
+            <span>Pop</span>
+            <span>Disco</span>
+            <span>Chill</span>
+            <span>Anything but country</span>
+        </div>
+
+        <div class="dna-row">
+            <span>Musical era</span>
+            <span>Old and new</span>
+        </div>
+
+        <div class="dna-row">
+            <span>Concert of choice</span>
+            <span>A$AP Rocky (again)</span>
+        </div>
+
+        <div class="dna-row">
+            <span>Guilty pleasure</span>
+            <span>One Direction</span>
+        </div>
+
+        <div class="dna-row">
+            <span>Streaming platform</span>
+            <span>Spotify</span>
+        </div>
+
+        <div class="dna-row">
+            <span>Listening personality</span>
+            <span>The Vibe Curator</span>
+        </div>
+
+        <div class="center" style="margin-top:25px;">
+
+            <a class="pill-button"
+               href="https://open.spotify.com/user/lt2excgyosvon2o7ki1yxm7gy"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Liv's Spotify ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="sophie-note paper tape">
+
+        <h3>A Note From Sophie</h3>
+
+        <p>
+            You genuinely have some of the best music taste.
+            You always find the most niche songs and somehow
+            have a playlist for every possible scenario.
+            I love that no matter what we're doing, you've
+            got music that matches the vibe perfectly.
+        </p>
+
+        <p>♡</p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 05 — THE LIV RADIO -->
+
+<section class="section pink">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 05</span>
+        <h2>The Liv Radio</h2>
+        <p>Whatever the mood, there's a station for it.</p>
+    </div>
+
+    <div class="radio-layout">
+
+        <div>
+
+            <div class="radio">
+
+                <div class="radio-handle"></div>
+                <div class="antenna"></div>
+
+                <div class="radio-body">
+
+                    <div class="radio-screen">
+
+                        <h3>LIV FM 02.15</h3>
+
+                        <div class="radio-frequency"
+                             id="radioFrequency">
+                            92.7 FM
+                        </div>
+
+                        <div class="radio-station-name"
+                             id="radioStationName">
+                            Man Hater FM
+                        </div>
+
+                    </div>
+
+                    <div class="radio-bottom">
+
+                        <div class="speaker"></div>
+
+                        <div class="dial-area">
+
+                            <button class="radio-dial"
+                                    id="radioDial"
+                                    onclick="changeStation(1)"
+                                    aria-label="Tune to the next station">
+                            </button>
+
+                            <p>TURN TO TUNE</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="radio-controls">
+
+                <button onclick="changeStation(-1)">
+                    ◀ Previous
+                </button>
+
+                <button onclick="changeStation(1)">
+                    Next ▶
+                </button>
+
+            </div>
+
+            <select class="station-select"
+                    id="stationSelect"
+                    aria-label="Choose a radio station"
+                    onchange="selectStation(this.value)">
+            </select>
+
+        </div>
+
+        <div class="radio-tracklist" aria-live="polite">
+
+            <span class="small-label">
+                ON THE AIR — TRACKLIST
+            </span>
+
+            <h3 id="stationTitle">Man Hater FM</h3>
+
+            <p id="stationDescription"></p>
+
+            <ol class="track-list" id="radioTracks"></ol>
+
+            <div id="radioBlank"></div>
+
+            <div class="radio-link" id="radioPlaylist"></div>
+
+        </div>
+
+    </div>
+
+    <p class="center"
+       style="font-size:12px;font-style:italic;margin-top:40px;">
+
+        Broadcasting from wherever Olivia happens to be.
+
+    </p>
+
+</div>
+
+</section>
+
+<!-- 06 — THE LISTENING ROOM -->
+
+<section class="section gingham">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 06</span>
+        <h2>The Listening Room</h2>
+        <p>Take a seat. Put a record on.</p>
+    </div>
+
+    <div class="listening-layout">
+
+        <div class="turntable">
+
+            <div class="turntable-top">
+
+                <div class="platter">
+
+                    <div class="vinyl player-record"
+                         id="playerRecord">
+
+                        <div class="vinyl-label">
+                            <span>The Liv</span>
+                            <span>Sessions ♡</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="tonearm-base"></div>
+
+                <svg class="tonearm"
+                     id="tonearm"
+                     viewBox="0 0 120 200"
+                     aria-hidden="true">
+
+                    <path d="M112 10 L103 115 L38 166"
+                          fill="none"
+                          stroke="#71384E"
+                          stroke-width="7"
+                          stroke-linecap="round"/>
+
+                    <rect x="20"
+                          y="156"
+                          width="32"
+                          height="15"
+                          rx="3"
+                          fill="#913C60"
+                          transform="rotate(-38 36 163)"/>
+
+                </svg>
+
+                <div class="power-light" id="powerLight">
+                    <span></span>
+                    POWER
+                </div>
+
+            </div>
+
+            <div class="turntable-brand">
+                <span>LIV SESSIONS</span>
+                <span>33⅓ RPM ♡</span>
+            </div>
+
+        </div>
+
+        <div class="now-playing">
+
+            <span class="small-label">SELECTED RECORD</span>
+
+            <h3 id="playingTitle">Choose a Track</h3>
+
+            <p id="playingArtist">
+                A little collection of songs from our lives.
+            </p>
+
+            <div class="player-controls">
+
+                <button onclick="changeTrack(-1)"
+                        aria-label="Previous track">
+                    ◀◀
+                </button>
+
+                <button class="play-button"
+                        id="playButton"
+                        onclick="toggleRecord()"
+                        aria-label="Start record animation"
+                        aria-pressed="false">
+                    ▶
+                </button>
+
+                <button onclick="changeTrack(1)"
+                        aria-label="Next track">
+                    ▶▶
+                </button>
+
+            </div>
+
+            <a class="pill-button"
+               id="listenLink"
+               href="https://open.spotify.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                ♫ Listen on Spotify
+            </a>
+
+            <p class="player-status" id="playerStatus">
+                Spin the record or open the song on Spotify.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="listening-tracklist paper">
+
+        <h3>The Liv Sessions — Track Selection</h3>
+
+        <div id="playerTracklist"></div>
+
+        <!-- Add more songs to the playerTracks array
+             in the JavaScript section below. -->
+
+    </div>
+
+    <!-- A SMALL BONUS COLLECTION OF HER PLAYLISTS -->
+
+    <div class="spotify-corner tape">
+
+        <span class="small-label">FROM LIV'S OWN COLLECTION</span>
+
+        <h3>A Little Corner of Her Spotify</h3>
+
+        <p>
+            A few of the many playlists you've made.
+            Because apparently there really is a playlist
+            for everything.
+        </p>
+
+        <div class="spotify-playlists"
+             id="spotifyPlaylists">
+        </div>
+
+        <div id="spotifyPlayer"></div>
+
+        <p id="spotifyDirectLink" class="center"></p>
+
+        <div class="center">
+
+            <a class="outline-button"
+               href="https://open.spotify.com/user/lt2excgyosvon2o7ki1yxm7gy/playlists"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore the full collection ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 07 — GUESS THE SONG -->
+
+<section class="section green">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 07</span>
+        <h2>Guess the Song</h2>
+        <p>Let's see how well Olivia actually knows her music.</p>
+    </div>
+
+    <div class="quiz-container">
+
+        <div id="quizGame">
+
+            <div class="quiz-top">
+                <span id="questionNumber">QUESTION 01 OF 15</span>
+                <span id="quizScore">SCORE: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="quiz-progress"
+                     id="quizProgress">
+                </div>
+            </div>
+
+            <h3 class="quiz-question"
+                id="quizQuestion">
+            </h3>
+
+            <div class="quiz-options"
+                 id="quizOptions">
+            </div>
+
+            <div class="quiz-feedback"
+                 id="quizFeedback"
+                 aria-live="polite">
+            </div>
+
+            <button class="pill-button quiz-next"
+                    id="quizNext"
+                    onclick="nextQuestion()"
+                    disabled>
+                Next Question →
+            </button>
+
+        </div>
+
+        <div class="quiz-result"
+             id="quizResult"
+             hidden>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 08 — LIV WRAPPED -->
+
+<section class="section wrapped-section">
+
+<div class="inner">
+
+    <div class="heading">
+        <span class="eyebrow">TRACK 08</span>
+        <h2>The Official Liv Wrapped</h2>
+        <p>
+            2026, according to the highly unreliable
+            statistics of Sophie.
+        </p>
+    </div>
+
+    <div class="wrapped-card" id="wrappedCard">
+
+        <div class="wrapped-decoration decoration-one"></div>
+        <div class="wrapped-decoration decoration-two"></div>
+
+        <div class="wrapped-bars" id="wrappedBars"></div>
+
+        <div class="wrapped-header">
+            LIV WRAPPED — 2026
+        </div>
+
+        <div class="wrapped-content"
+             id="wrappedContent"
+             aria-live="polite">
+        </div>
+
+        <div class="wrapped-controls">
+
+            <button id="wrappedPrevious"
+                    onclick="changeWrapped(-1)"
+                    aria-label="Previous Wrapped slide">
+                ←
+            </button>
+
+            <span id="wrappedCount">01 / 08</span>
+
+            <button onclick="changeWrapped(1)"
+                    aria-label="Next Wrapped slide">
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="wrapped-extra tape">
+
+    <p class="wrapped-disclaimer">
+        No actual streaming statistics were harmed
+        in the making of this report.
+    </p>
+
+</div>
+
+</section>
+
+<!-- CLOSING -->
+
+<section class="closing">
+
+    <div class="closing-heart">♡</div>
+
+    <blockquote>
+        If I ever hear one of these songs years from now,
+        I know I'll immediately think of you and this
+        little era of our lives.
+    </blockquote>
+
+    <p>With love, always.</p>
+
+    <a class="next-chapter" href="letter.html">
+        FINAL CHAPTER — A LETTER →
+    </a>
+
+</section>
+
+</main>
+
+<!-- ORIGINAL FOOTER -->
+
+<footer>
+
+    <h2 class="footer-title">Liv, Laugh, Love</h2>
+
+    <p>Made with love by Sophie</p>
+
+    <p>Christmas 2026 ♡</p>
+
+</footer>
+
+<script>
+
+/* =========================================
+   GENERAL SPOTIFY SEARCH LINKS
+========================================= */
+
+function spotifySearch(song, artist = "") {
+    return "https://open.spotify.com/search/" +
+        encodeURIComponent(song + " " + artist);
+}
+
+function renderTracks(elementId, songs) {
+
+    const container = document.getElementById(elementId);
+
+    container.innerHTML = "";
+
+    songs.forEach(function(song) {
+
+        const li = document.createElement("li");
+
+        const title = document.createElement("span");
+        title.textContent = song.title;
+
+        const link = document.createElement("a");
+
+        link.href = spotifySearch(
+            song.title,
+            song.artist || ""
+        );
+
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "↗";
+        link.setAttribute(
+            "aria-label",
+            "Find " + song.title + " on Spotify"
+        );
+
+        li.appendChild(title);
+        li.appendChild(link);
+
+        container.appendChild(li);
+
+    });
+}
+
+
+/* =========================================
+   01 — RECORD COLLECTION
+========================================= */
+
+const records = [
+
+    {
+        title: "K.I.D.S.",
+        artist: "Mac Miller · 2010",
+        description: "One of our mutual favourites.",
+        songs: [
+            // Add your favourite K.I.D.S. tracks here.
+        ],
+        link: spotifySearch("K.I.D.S.", "Mac Miller")
+    },
+
+    {
+        title: "Liv's Favourite Album",
+        artist: "",
+        description: "",
+        songs: [],
+        link: ""
+    },
+
+    {
+        title: "The No-Skip Record",
+        artist: "",
+        description: "",
+        songs: [],
+        link: ""
+    },
+
+    {
+        title: "Favourite Album Cover",
+        artist: "",
+        description: "",
+        songs: [],
+        link: ""
+    }
+
+];
+
+function showRecord(index) {
+
+    const record = records[index];
+
+    const details = document.getElementById("recordDetails");
+
+    details.innerHTML = `
+        <span class="small-label">
+            RECORD NO. ${String(index + 1).padStart(2, "0")}
+        </span>
+
+        <h3>${record.title}</h3>
+
+        <p>${record.artist}</p>
+
+        <p>${record.description}</p>
+
+        <p class="small-label">FAVOURITE TRACKS</p>
+
+        ${
+            record.songs.length
+            ? record.songs.map(song =>
+                `<p>${song}</p>`
+              ).join("")
+            : `<div class="blank-lines"></div>`
+        }
+
+        ${
+            record.link
+            ? `<a class="pill-button"
+                  href="${record.link}"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Explore the record ↗
+               </a>`
+            : ""
+        }
+    `;
+
+}
+
+
+/* =========================================
+   03 — MEMORY TRACKLISTS
+========================================= */
+
+const summerSongs = [
+
+    {
+        title: "Smalltown Boy",
+        artist: "Bronski Beat"
+    },
+
+    {
+        title: "Peso",
+        artist: "A$AP Rocky"
+    },
+
+    {
+        title: "Aye",
+        artist: ""
+    },
+
+    {
+        title: "Road Trips",
+        artist: ""
+    },
+
+    {
+        title: "PMW",
+        artist: ""
+    }
+
+];
+
+const pregameSongs = [
+
+    {
+        title: "Return of the Mack",
+        artist: "Mark Morrison"
+    },
+
+    {
+        title: "Stay Schemin'",
+        artist: "Rick Ross"
+    },
+
+    {
+        title: "Hate It or Love It",
+        artist: "The Game"
+    },
+
+    {
+        title: "Hood Gone Love It",
+        artist: "Jay Rock"
+    },
+
+    {
+        title: "Ms. Jackson",
+        artist: "Outkast"
+    },
+
+    {
+        title: "Julia",
+        artist: "SZA"
+    }
+
+];
+
+const nightSongs = [
+
+    {
+        title: "Fastlove, Pt. 1",
+        artist: "George Michael"
+    }
+
+];
+
+renderTracks("summerTracks", summerSongs);
+renderTracks("pregameTracks", pregameSongs);
+renderTracks("nightTracks", nightSongs);
+
+
+/* =========================================
+   05 — INTERACTIVE RADIO
+========================================= */
+
+const stations = [
+
+    {
+        name: "Getting Ready FM",
+        frequency: "88.1",
+        description: "A full beat, a good outfit and nowhere to rush.",
+        songs: [
+            // Add getting ready songs here.
+        ],
+        playlist: ""
+    },
+
+    {
+        name: "Late Night Drive FM",
+        frequency: "90.5",
+        description: "Windows down. No particular destination.",
+        songs: [
+            // Add late night drive songs here.
+        ],
+        playlist: ""
+    },
+
+    {
+        name: "Man Hater FM",
+        frequency: "92.7",
+        description: "A very important public service.",
+        songs: [
+
+            { title: "Housewife", artist: "" },
+            { title: "Dead to Me", artist: "" },
+            { title: "Rules", artist: "" },
+            { title: "Nasty", artist: "" },
+            { title: "Better Than Me", artist: "" },
+            { title: "A Year Without Rain", artist: "Selena Gomez & The Scene" }
+
+        ],
+        playlist: ""
+    },
+
+    {
+        name: "Lover Girl FM",
+        frequency: "95.3",
+        description: "For the Charlotte York in all of us.",
+        songs: [
+            // Add lover girl songs here.
+        ],
+        playlist: ""
+    },
+
+    {
+        name: "Party Girl FM",
+        frequency: "98.9",
+        description: "For the nights we don't want to end.",
+        songs: pregameSongs,
+        playlist: ""
+    },
+
+    {
+        name: "Sunday Morning FM",
+        frequency: "102.5",
+        description: "An iced coffee and absolutely no responsibilities.",
+        songs: [
+            // Add Sunday morning songs here.
+        ],
+        playlist: ""
+    },
+
+    {
+        name: "Mac FM",
+        frequency: "104.3",
+        description: "A little Mac Miller appreciation station.",
+        songs: [],
+        playlist: "6JEVlFKajmnhy9H6jWZ11x"
+    },
+
+    {
+        name: "Christmas FM",
+        frequency: "106.7",
+        description: "A little festive bonus for the Christmas edition.",
+        songs: [],
+        playlist: "5yqGiuhHslao3ppSvlCNON"
+    }
+
+];
+
+let currentStation = 2;
+
+const stationSelect = document.getElementById("stationSelect");
+
+stations.forEach(function(station, index) {
+
+    const option = document.createElement("option");
+
+    option.value = index;
+    option.textContent =
+        station.frequency + " FM — " + station.name;
+
+    stationSelect.appendChild(option);
+
+});
+
+function updateRadio() {
+
+    const station = stations[currentStation];
+
+    document.getElementById("radioFrequency").textContent =
+        station.frequency + " FM";
+
+    document.getElementById("radioStationName").textContent =
+        station.name;
+
+    document.getElementById("stationTitle").textContent =
+        station.name;
+
+    document.getElementById("stationDescription").textContent =
+        station.description;
+
+    document.getElementById("radioDial").style.transform =
+        "rotate(" + (-140 + currentStation * 40) + "deg)";
+
+    stationSelect.value = currentStation;
+
+    renderTracks("radioTracks", station.songs);
+
+    const blank = document.getElementById("radioBlank");
+
+    blank.innerHTML =
+        station.songs.length === 0 && !station.playlist
+        ? '<div class="blank-lines"></div>'
+        : "";
+
+    const playlistArea =
+        document.getElementById("radioPlaylist");
+
+    playlistArea.innerHTML = "";
+
+    if (station.playlist) {
+
+        const link = document.createElement("a");
+
+        link.className = "pill-button";
+
+        link.href =
+            "https://open.spotify.com/playlist/" +
+            station.playlist;
+
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "♫ Tune in on Spotify";
+
+        playlistArea.appendChild(link);
+
+    }
+
+}
+
+function changeStation(direction) {
+
+    currentStation =
+        (currentStation + direction + stations.length)
+        % stations.length;
+
+    updateRadio();
+
+}
+
+function selectStation(index) {
+
+    currentStation = Number(index);
+
+    updateRadio();
+
+}
+
+updateRadio();
+
+
+/* =========================================
+   06 — INTERACTIVE RECORD PLAYER
+
+   These are selected from Sophie's answers,
+   not claimed to be Liv's actual top tracks.
+========================================= */
+
+const playerTracks = [
+
+    {
+        title: "You Get What You Give",
+        artist: "New Radicals"
+    },
+
+    {
+        title: "Julia",
+        artist: "SZA"
+    },
+
+    {
+        title: "Fastlove, Pt. 1",
+        artist: "George Michael"
+    },
+
+    {
+        title: "Peso",
+        artist: "A$AP Rocky"
+    },
+
+    {
+        title: "Return of the Mack",
+        artist: "Mark Morrison"
+    },
+
+    {
+        title: "Hate It or Love It",
+        artist: "The Game & 50 Cent"
+    },
+
+    {
+        title: "Smalltown Boy",
+        artist: "Bronski Beat"
+    },
+
+    {
+        title: "Childs Play",
+        artist: "Drake"
+    },
+
+    {
+        title: "Ms. Jackson",
+        artist: "Outkast"
+    }
+
+];
+
+let currentTrack = -1;
+let recordSpinning = false;
+
+function renderPlayerTracklist() {
+
+    const list = document.getElementById("playerTracklist");
+
+    list.innerHTML = "";
+
+    playerTracks.forEach(function(track, index) {
+
+        const button = document.createElement("button");
+
+        button.className = "player-track";
+
+        if (index === currentTrack) {
+            button.classList.add("active");
+        }
+
+        button.innerHTML = `
+            <span class="track-number">
+                ${String(index + 1).padStart(2, "0")}
+            </span>
+
+            <span>${track.title}</span>
+
+            <span class="track-artist">
+                ${track.artist}
+            </span>
+
+            <span>♫</span>
+        `;
+
+        button.onclick = function() {
+            selectTrack(index);
+        };
+
+        list.appendChild(button);
+
+    });
+
+}
+
+function selectTrack(index) {
+
+    currentTrack = index;
+
+    const track = playerTracks[index];
+
+    document.getElementById("playingTitle").textContent =
+        track.title;
+
+    document.getElementById("playingArtist").textContent =
+        track.artist;
+
+    document.getElementById("listenLink").href =
+        spotifySearch(track.title, track.artist);
+
+    renderPlayerTracklist();
+
+}
+
+function changeTrack(direction) {
+
+    if (currentTrack === -1) {
+
+        selectTrack(
+            direction === 1 ? 0 : playerTracks.length - 1
+        );
+
+        return;
+
+    }
+
+    const next =
+        (currentTrack + direction + playerTracks.length)
+        % playerTracks.length;
+
+    selectTrack(next);
+
+}
+
+function toggleRecord() {
+
+    if (currentTrack === -1) {
+        selectTrack(0);
+    }
+
+    recordSpinning = !recordSpinning;
+
+    document.getElementById("playerRecord")
+        .classList.toggle("spinning", recordSpinning);
+
+    document.getElementById("tonearm")
+        .classList.toggle("playing", recordSpinning);
+
+    document.getElementById("powerLight")
+        .classList.toggle("on", recordSpinning);
+
+    const button = document.getElementById("playButton");
+
+    button.textContent = recordSpinning ? "Ⅱ" : "▶";
+
+    button.setAttribute(
+        "aria-pressed",
+        String(recordSpinning)
+    );
+
+    button.setAttribute(
+        "aria-label",
+        recordSpinning
+        ? "Pause record animation"
+        : "Start record animation"
+    );
+
+    document.getElementById("playerStatus").textContent =
+        recordSpinning
+        ? "Record spinning ♡ Open Spotify to hear the song."
+        : "Record paused.";
+
+}
+
+renderPlayerTracklist();
+
+
+/* =========================================
+   SPOTIFY PLAYLIST BONUS COLLECTION
+
+   All eight links supplied by Sophie.
+   Edit the display labels if necessary.
+========================================= */
+
+const playlists = [
+
+    {
+        name: ".𖥔 ݁ ˖⋆ ˚❆",
+        id: "7bqscNqqz6ievZULq27tPd"
+    },
+
+    {
+        name: "🪽🪽",
+        id: "3mvn6y3MIv8pKbOgvxN8BV"
+    },
+
+    {
+        name: "december",
+        id: "5yqGiuhHslao3ppSvlCNON"
+    },
+
+    {
+        name: "mac",
+        id: "6JEVlFKajmnhy9H6jWZ11x"
+    },
+
+    {
+        name: "best songs oat",
+        id: "4dQQqhilhenE0XC8Xrp90H"
+    },
+
+    {
+        name: "soundtrack if i made a film",
+        id: "4B8UDQBevZit9QeRNgW0jB"
+    },
+
+    {
+        name: "with the girls",
+        id: "7ABeEkAkovmDQhMSjruvCd"
+    },
+
+    {
+        name: "Another Liv Playlist",
+        id: "0XQKpLFv89NjSG5B9cpPap"
+    }
+
+];
+
+function renderPlaylists() {
+
+    const container =
+        document.getElementById("spotifyPlaylists");
+
+    playlists.forEach(function(playlist, index) {
+
+        const button = document.createElement("button");
+
+        button.className = "playlist-button";
+
+        button.innerHTML = `
+            <span class="mini-record"></span>
+
+            <span>
+                ${playlist.name}
+                <small>From Liv's collection</small>
+            </span>
+        `;
+
+        button.onclick = function() {
+            loadPlaylist(index);
+        };
+
+        container.appendChild(button);
+
+    });
+
+}
+
+function loadPlaylist(index) {
+
+    const playlist = playlists[index];
+
+    document.querySelectorAll(".playlist-button")
+        .forEach(function(button, i) {
+
+            button.classList.toggle(
+                "active",
+                i === index
+            );
+
+        });
+
+    const player = document.getElementById("spotifyPlayer");
+
+    player.innerHTML = "";
+
+    const iframe = document.createElement("iframe");
+
+    iframe.className = "spotify-embed";
+
+    iframe.src =
+        "https://open.spotify.com/embed/playlist/" +
+        playlist.id +
+        "?utm_source=generator";
+
+    iframe.title = "Spotify playlist: " + playlist.name;
+
+    iframe.height = "352";
+
+    iframe.loading = "lazy";
+
+    iframe.allow =
+        "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+
+    iframe.setAttribute("allowfullscreen", "");
+
+    player.appendChild(iframe);
+
+    const direct = document.getElementById("spotifyDirectLink");
+
+    direct.innerHTML = "";
+
+    const link = document.createElement("a");
+
+    link.href =
+        "https://open.spotify.com/playlist/" +
+        playlist.id;
+
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+    link.textContent = "Open this playlist on Spotify ↗";
+
+    link.style.fontSize = "12px";
+
+    direct.appendChild(link);
+
+}
+
+renderPlaylists();
+
+
+/* =========================================
+   07 — GUESS THE SONG QUIZ
+========================================= */
+
+const quizQuestions = [
+
+    {
+        question: "Who performs Fastlove, Pt. 1?",
+        options: [
+            "George Michael",
+            "Mac Miller",
+            "Drake",
+            "Mark Morrison"
+        ],
+        correct: 0
+    },
+
+    {
+        question: "Which artist released K.I.D.S.?",
+        options: [
+            "A$AP Rocky",
+            "Mac Miller",
+            "Drake",
+            "Kanye West"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "Who released Ice Ice Baby?",
+        options: [
+            "MC Hammer",
+            "Eminem",
+            "Vanilla Ice",
+            "Ice Cube"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "Which song features The Game and 50 Cent?",
+        options: [
+            "Peso",
+            "Ms. Jackson",
+            "Stay Schemin'",
+            "Hate It or Love It"
+        ],
+        correct: 3
+    },
+
+    {
+        question: "Which SZA project features Julia?",
+        options: [
+            "Ctrl",
+            "Z",
+            "SOS",
+            "S"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "Who performs Smalltown Boy?",
+        options: [
+            "Bronski Beat",
+            "Wham!",
+            "ABBA",
+            "Pet Shop Boys"
+        ],
+        correct: 0
+    },
+
+    {
+        question: "Who performs the iconic I Love You Jesus?",
+        options: [
+            "Lana Del Rey",
+            "SZA",
+            "Trisha Paytas",
+            "Lady Gaga"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "Which Drake album features Childs Play?",
+        options: [
+            "Take Care",
+            "Scorpion",
+            "Nothing Was the Same",
+            "Views"
+        ],
+        correct: 3
+    },
+
+    {
+        question: "Who sings Return of the Mack?",
+        options: [
+            "George Michael",
+            "Mark Morrison",
+            "Usher",
+            "Ne-Yo"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "Which artist released Peso?",
+        options: [
+            "A$AP Rocky",
+            "Mac Miller",
+            "Kendrick Lamar",
+            "Jay Rock"
+        ],
+        correct: 0
+    },
+
+    {
+        question: "What was One Direction's debut studio album?",
+        options: [
+            "Take Me Home",
+            "Midnight Memories",
+            "Up All Night",
+            "Four"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "Which group released Ms. Jackson?",
+        options: [
+            "Wu-Tang Clan",
+            "Outkast",
+            "N.W.A",
+            "A Tribe Called Quest"
+        ],
+        correct: 1
+    },
+
+    {
+        question: "Which George Michael album features Fastlove?",
+        options: [
+            "Faith",
+            "Patience",
+            "Older",
+            "Listen Without Prejudice Vol. 1"
+        ],
+        correct: 2
+    },
+
+    {
+        question: "Who performs You Get What You Give?",
+        options: [
+            "Oasis",
+            "Third Eye Blind",
+            "The Verve",
+            "New Radicals"
+        ],
+        correct: 3
+    },
+
+    {
+        question: "Which Lana Del Rey album features Video Games?",
+        options: [
+            "Born to Die",
+            "Ultraviolence",
+            "Honeymoon",
+            "Lust for Life"
+        ],
+        correct: 0
+    }
+
+];
+
+let questionIndex = 0;
+let score = 0;
+let answered = false;
+
+function renderQuestion() {
+
+    answered = false;
+
+    const question = quizQuestions[questionIndex];
+
+    document.getElementById("questionNumber").textContent =
+        "QUESTION " +
+        String(questionIndex + 1).padStart(2, "0") +
+        " OF " + quizQuestions.length;
+
+    document.getElementById("quizScore").textContent =
+        "SCORE: " + score;
+
+    document.getElementById("quizProgress").style.width =
+        (questionIndex / quizQuestions.length * 100) + "%";
+
+    document.getElementById("quizQuestion").textContent =
+        question.question;
+
+    document.getElementById("quizFeedback").textContent = "";
+
+    const next = document.getElementById("quizNext");
+
+    next.disabled = true;
+
+    next.textContent =
+        questionIndex === quizQuestions.length - 1
+        ? "See My Results ♡"
+        : "Next Question →";
+
+    const options = document.getElementById("quizOptions");
+
+    options.innerHTML = "";
+
+    question.options.forEach(function(option, index) {
+
+        const button = document.createElement("button");
+
+        button.className = "quiz-option";
+
+        button.innerHTML = `
+            <span class="option-letter">
+                ${String.fromCharCode(65 + index)}.
+            </span>
+
+            <span>${option}</span>
+        `;
+
+        button.onclick = function() {
+            answerQuestion(index);
+        };
+
+        options.appendChild(button);
+
+    });
+
+}
+
+function answerQuestion(index) {
+
+    if (answered) return;
+
+    answered = true;
+
+    const question = quizQuestions[questionIndex];
+
+    const buttons =
+        document.querySelectorAll(".quiz-option");
+
+    buttons.forEach(function(button, i) {
+
+        button.disabled = true;
+
+        if (i === question.correct) {
+
+            button.classList.add("correct");
+
+        } else if (i === index) {
+
+            button.classList.add("incorrect");
+
+        }
+
+    });
+
+    const correct = index === question.correct;
+
+    if (correct) {
+        score++;
+    }
+
+    document.getElementById("quizFeedback").textContent =
+        correct
+        ? "Correct! Certified music enthusiast. ♡"
+        : "Olivia, we're going to pretend that didn't happen. The answer was " +
+          question.options[question.correct] + ".";
+
+    document.getElementById("quizScore").textContent =
+        "SCORE: " + score;
+
+    document.getElementById("quizProgress").style.width =
+        ((questionIndex + 1) / quizQuestions.length * 100) + "%";
+
+    document.getElementById("quizNext").disabled = false;
+
+}
+
+function nextQuestion() {
+
+    if (!answered) return;
+
+    questionIndex++;
+
+    if (questionIndex >= quizQuestions.length) {
+
+        showQuizResult();
+
+    } else {
+
+        renderQuestion();
+
+    }
+
+}
+
+function showQuizResult() {
+
+    document.getElementById("quizGame").hidden = true;
+
+    const result = document.getElementById("quizResult");
+
+    result.hidden = false;
+
+    let title;
+    let message;
+
+    if (score >= 13) {
+
+        title = "The Human Spotify";
+
+        message =
+            "You're basically a walking music library. " +
+            "Honestly, we expected nothing less.";
+
+    } else if (score >= 10) {
+
+        title = "Certified Music Snob";
+
+        message =
+            "The playlists speak for themselves.";
+
+    } else if (score >= 6) {
+
+        title = "Casual Listener";
+
+        message =
+            "A few questionable answers, but we'll let it slide.";
+
+    } else {
+
+        title = "Spotify Premium Revoked";
+
+        message =
+            "Olivia, we need to talk.";
+
+    }
+
+    result.innerHTML = `
+        <span class="small-label">
+            YOUR OFFICIAL MUSIC TITLE
+        </span>
+
+        <div class="result-score">
+            ${score}/${quizQuestions.length}
+        </div>
+
+        <h3>${title}</h3>
+
+        <p>${message}</p>
+
+        <button class="pill-button"
+                onclick="restartQuiz()">
+            Play Again ♡
+        </button>
+    `;
+
+}
+
+function restartQuiz() {
+
+    questionIndex = 0;
+    score = 0;
+    answered = false;
+
+    document.getElementById("quizResult").hidden = true;
+
+    document.getElementById("quizGame").hidden = false;
+
+    renderQuestion();
+
+}
+
+renderQuestion();
+
+
+/* =========================================
+   08 — LIV WRAPPED
+========================================= */
+
+const wrappedSlides = [
+
+    {
+        category: "YOUR TOP ARTIST",
+        answer: "A$AP Rocky",
+        description: "To absolutely nobody's surprise.",
+        image: "images/wrapped-asap.jpg",
+        background: "#913C60",
+        color: "#FFF9F5"
+    },
+
+    {
+        category: "MOST OVERPLAYED SONG",
+        answer: "Fastlove, Pt. 1",
+        description: "George Michael deserves a personal thank-you.",
+        image: "images/wrapped-fastlove.jpg",
+        background: "#DCE8C8",
+        color: "#526744"
+    },
+
+    {
+        category: "MOST LIKELY TO SCREAM IN THE CAR",
+        answer: "Childs Play",
+        description: "Drake, featuring Olivia Kryk.",
+        image: "images/wrapped-drake.jpg",
+        background: "#F6B9CF",
+        color: "#913C60"
+    },
+
+    {
+        category: "YOUR EMOTIONAL SUPPORT SONG",
+        answer: "____________",
+        description: "For the occasional sad girl moment.",
+        image: "",
+        background: "#71384E",
+        color: "#FFF9F5"
+    },
+
+    {
+        category: "MOST LIKELY TO DEDICATE TO A QUESTIONABLE MAN",
+        answer: "____________",
+        description: "Unfortunately.",
+        image: "",
+        background: "#DCE8C8",
+        color: "#526744"
+    },
+
+    {
+        category: "YOUR TOP MUSICAL MOODS",
+        answer: "Rap. Oldies. Pop.",
+        description: "Genre loyalty? Never heard of it.",
+        image: "",
+        background: "#F6B9CF",
+        color: "#913C60"
+    },
+
+    {
+        category: "YOUR GUILTY PLEASURE",
+        answer: "One Direction",
+        description: "The directioner never really left.",
+        image: "images/wrapped-onedirection.jpg",
+        background: "#913C60",
+        color: "#FFF9F5"
+    },
+
+    {
+        category: "YOUR LISTENING PERSONALITY",
+        answer: "The Vibe Curator",
+        description: "A playlist for every possible situation.",
+        image: "",
+        background: "#DCE8C8",
+        color: "#526744"
+    }
+
+];
+
+let wrappedIndex = 0;
+
+function renderWrapped() {
+
+    const slide = wrappedSlides[wrappedIndex];
+
+    const card = document.getElementById("wrappedCard");
+
+    card.style.background = slide.background;
+    card.style.color = slide.color;
+
+    const bars = document.getElementById("wrappedBars");
+
+    bars.innerHTML = "";
+
+    wrappedSlides.forEach(function(_, index) {
+
+        const bar = document.createElement("div");
+
+        bar.className = "wrapped-bar";
+
+        if (index <= wrappedIndex) {
+            bar.classList.add("filled");
+        }
+
+        bars.appendChild(bar);
+
+    });
+
+    const content = document.getElementById("wrappedContent");
+
+    content.classList.remove("animate");
+
+    content.innerHTML = `
+
+        ${
+            slide.image
+            ? `
+                <div class="wrapped-art">
+
+                    <div class="image-space">
+
+                        <div class="placeholder">
+                            <span>♫</span>
+                            ALBUM ART
+                        </div>
+
+                        <img src="${slide.image}"
+                             alt="${slide.answer}"
+                             onerror="this.style.display='none'">
+
+                    </div>
+
+                </div>
+              `
+            : `<div class="wrapped-symbol">✧ ♫ ♡</div>`
+        }
+
+        <div class="wrapped-category">
+            ${slide.category}
+        </div>
+
+        <h3 class="wrapped-answer">
+            ${slide.answer}
+        </h3>
+
+        <p class="wrapped-description">
+            ${slide.description}
+        </p>
+
+    `;
+
+    void content.offsetWidth;
+
+    content.classList.add("animate");
+
+    document.getElementById("wrappedCount").textContent =
+        String(wrappedIndex + 1).padStart(2, "0") +
+        " / " +
+        String(wrappedSlides.length).padStart(2, "0");
+
+    document.getElementById("wrappedPrevious").disabled =
+        wrappedIndex === 0;
+
+}
+
+function changeWrapped(direction) {
+
+    wrappedIndex =
+        (wrappedIndex + direction + wrappedSlides.length)
+        % wrappedSlides.length;
+
+    renderWrapped();
+
+}
+
+renderWrapped();
+
+</script>
+
+</body>
+</html>

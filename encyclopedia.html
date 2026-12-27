@@ -1,0 +1,3382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Liv Encyclopedia ♡</title>
+
+<style>
+
+:root {
+    --pink: #FCE4EC;
+    --strawberry: #F6B9CF;
+    --rose: #E88EAE;
+    --berry: #B95078;
+    --matcha: #DCE8C8;
+    --cream: #FFF9F5;
+    --text: #71384E;
+    --dark: #913C60;
+    --green: #526744;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* ORIGINAL BANNER */
+
+.top-strip {
+    display: flex;
+    justify-content: space-between;
+    background: var(--matcha);
+    color: #526744;
+    padding: 10px 6%;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.banner {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 38px 20px 30px;
+    background-color: var(--strawberry);
+    background-image:
+        linear-gradient(90deg,#E88EAE 1px,transparent 1px),
+        linear-gradient(#E88EAE 1px,transparent 1px);
+    background-size: 24px 24px;
+    border-bottom: 1px solid var(--rose);
+}
+
+.title-paper {
+    position: relative;
+    background: var(--pink);
+    max-width: 790px;
+    margin: 12px auto;
+    padding: 25px 30px 22px;
+    transform: rotate(-1.5deg);
+    box-shadow: 4px 6px 0 #B9507820;
+    border: 1px solid #E7A0BA;
+}
+
+.title-paper::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: calc(50% - 65px);
+    width: 130px;
+    height: 29px;
+    background: #DCE8C8DD;
+    transform: rotate(4deg);
+    z-index: 2;
+}
+
+.banner h1 {
+    font-family: Georgia,serif;
+    font-size: clamp(43px,7vw,88px);
+    font-style: italic;
+    font-weight: normal;
+    letter-spacing: -3px;
+    color: var(--dark);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.banner-subtitle {
+    font-size: 18px;
+    font-style: italic;
+    margin: 8px 0 0;
+}
+
+.banner-heart {
+    position: absolute;
+    font-size: 85px;
+    color: var(--pink);
+    transform: rotate(-20deg);
+    left: 5%;
+    top: 25px;
+}
+
+.banner-star {
+    position: absolute;
+    font-size: 65px;
+    color: var(--pink);
+    right: 6%;
+    top: 35px;
+    transform: rotate(12deg);
+}
+
+.banner-note {
+    font-size: 14px;
+    font-style: italic;
+    transform: rotate(2deg);
+    margin: 18px 0 0;
+}
+
+/* ORIGINAL NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: var(--cream);
+    border-bottom: 1px solid var(--rose);
+    padding: 15px 10px;
+    gap: 10px 24px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 0;
+    border-bottom: 1px solid transparent;
+    transition: .2s;
+}
+
+nav a:hover,
+nav .active {
+    color: var(--berry);
+    border-bottom: 1px solid var(--berry);
+}
+
+/* PAGE TITLE */
+
+.page-intro {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.chapter {
+    display: inline-block;
+    background: var(--matcha);
+    color: var(--green);
+    padding: 8px 15px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    transform: rotate(-2deg);
+}
+
+.page-intro h2 {
+    font-size: clamp(38px,6vw,65px);
+    font-style: italic;
+    font-weight: normal;
+    color: var(--dark);
+    margin: 20px 0 12px;
+}
+
+.page-intro p {
+    font-style: italic;
+}
+
+/* GENERAL DESIGN */
+
+.section {
+    padding: 55px 25px;
+    border-top: 1px solid #EBCDD7;
+}
+
+.inner {
+    max-width: 1080px;
+    margin: auto;
+}
+
+.pink {
+    background: var(--pink);
+}
+
+.green {
+    background: var(--matcha);
+}
+
+.cream {
+    background: var(--cream);
+}
+
+.gingham {
+    background-color: var(--pink);
+    background-image:
+        repeating-linear-gradient(
+            0deg,transparent 0 15px,
+            #E88EAE35 15px 30px
+        ),
+        repeating-linear-gradient(
+            90deg,transparent 0 15px,
+            #E88EAE35 15px 30px
+        );
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading small {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.heading h2 {
+    font-size: clamp(30px,4vw,46px);
+    font-style: italic;
+    font-weight: normal;
+    color: var(--dark);
+    margin: 12px 0;
+}
+
+.heading p {
+    font-style: italic;
+    line-height: 1.7;
+}
+
+h3 {
+    font-weight: normal;
+    font-style: italic;
+    color: var(--dark);
+    font-size: 28px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.paper {
+    position: relative;
+    background: var(--cream);
+    border: 1px solid #EBCDD7;
+    padding: 28px;
+    box-shadow: 5px 6px 0 #71384E15;
+}
+
+.paper h3 {
+    margin-top: 0;
+}
+
+.tape::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: calc(50% - 45px);
+    width: 90px;
+    height: 25px;
+    background: #D8BF9DDD;
+    transform: rotate(5deg);
+    z-index: 3;
+}
+
+/* BLANK WRITING SPACES */
+
+.blank-lines {
+    min-height: 125px;
+    background-image: repeating-linear-gradient(
+        transparent 0px,
+        transparent 30px,
+        #E8C8D4 30px,
+        #E8C8D4 31px
+    );
+    line-height: 31px;
+    margin-top: 15px;
+}
+
+.blank-lines p {
+    margin: 0;
+    line-height: 31px;
+}
+
+/* PHOTO PLACEHOLDERS */
+
+.image-space {
+    position: relative;
+    background: var(--pink);
+    min-height: 180px;
+    overflow: hidden;
+}
+
+.image-space img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    color: var(--berry);
+    font-style: italic;
+}
+
+.polaroid {
+    position: relative;
+    background: white;
+    padding: 13px;
+    box-shadow: 7px 9px 0 var(--matcha),
+                8px 12px 20px #71384E25;
+    transform: rotate(-3deg);
+}
+
+.polaroid p {
+    text-align: center;
+    font-style: italic;
+    margin: 12px 0 3px;
+}
+
+/* OFFICIAL ID CARD */
+
+.id-card {
+    max-width: 730px;
+    margin: auto;
+    background: var(--cream);
+    padding: 25px;
+    border: 1px solid #A8BE91;
+    box-shadow: 7px 8px 0 #B8CBA4;
+    transform: rotate(-1deg);
+}
+
+.id-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #A8BE91;
+    padding-bottom: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--green);
+}
+
+.id-content {
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    gap: 25px;
+    padding-top: 20px;
+}
+
+.id-photo {
+    min-height: 280px;
+}
+
+.id-details h3 {
+    font-size: 35px;
+    margin: 0 0 15px;
+}
+
+.id-details p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.id-footer {
+    text-align: center;
+    border-top: 1px solid #A8BE91;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* ASTROLOGY */
+
+.astrology {
+    position: relative;
+    max-width: 850px;
+    margin: 55px auto 10px;
+    padding: 35px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    box-shadow: 7px 8px 0 #B8CBA4;
+}
+
+.astrology::before {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 27px;
+    top: -13px;
+    left: calc(50% - 55px);
+    background: #F6B9CFDD;
+    transform: rotate(-4deg);
+}
+
+.astro-heading {
+    text-align: center;
+}
+
+.astro-heading small {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.astro-heading h3 {
+    font-size: 43px;
+    margin: 12px 0;
+}
+
+.astro-heading p {
+    font-style: italic;
+}
+
+.astro-symbol {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 25px auto;
+    border: 1px solid var(--berry);
+    outline: 1px dashed var(--rose);
+    outline-offset: 7px;
+    border-radius: 50%;
+    background: var(--pink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 85px;
+    color: var(--dark);
+}
+
+.astro-star {
+    position: absolute;
+    color: var(--berry);
+    font-size: 25px;
+    animation: twinkle 3s infinite alternate;
+}
+
+.star-one {
+    top: -12px;
+    right: 0;
+}
+
+.star-two {
+    bottom: 0;
+    left: -12px;
+    animation-delay: 1s;
+}
+
+.star-three {
+    top: 25px;
+    left: -30px;
+    font-size: 17px;
+    animation-delay: 2s;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: .4;
+        transform: scale(.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+.astro-keywords {
+    text-align: center;
+    font-size: 14px;
+    font-style: italic;
+    margin: 25px 0;
+}
+
+.astro-facts {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.astro-fact {
+    padding: 18px 10px;
+    text-align: center;
+    background: var(--pink);
+    border: 1px solid var(--rose);
+}
+
+.astro-fact:nth-child(even) {
+    background: var(--matcha);
+    border-color: #B8CBA4;
+}
+
+.astro-fact small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.astro-fact span {
+    font-size: 19px;
+    font-style: italic;
+}
+
+.astro-description {
+    text-align: center;
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.9;
+}
+
+.astro-traits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.astro-trait-card {
+    background: var(--matcha);
+    padding: 22px;
+    border: 1px solid #B8CBA4;
+}
+
+.astro-trait-card:nth-child(2) {
+    background: var(--pink);
+    border-color: var(--rose);
+}
+
+.astro-trait-card h4 {
+    font-size: 23px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 15px;
+    color: var(--dark);
+}
+
+.astro-trait-card p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.astro-compatibility {
+    padding: 25px 0;
+    border-top: 1px dashed var(--rose);
+    text-align: center;
+}
+
+.astro-compatibility h4 {
+    font-size: 25px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+
+.zodiac-matches {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.zodiac-match {
+    min-width: 100px;
+    background: var(--pink);
+    padding: 15px;
+    border: 1px solid var(--rose);
+}
+
+.zodiac-match:nth-child(even) {
+    background: var(--matcha);
+    border-color: #B8CBA4;
+}
+
+.zodiac-match span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.zodiac-match p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.astro-note {
+    background: var(--pink);
+    padding: 25px;
+    margin-top: 35px;
+    transform: rotate(-1deg);
+    border: 1px solid var(--rose);
+}
+
+.astro-note h4 {
+    font-size: 25px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+.astro-note p {
+    margin: 0;
+}
+
+.astro-disclaimer {
+    font-size: 11px;
+    font-style: italic;
+    text-align: center;
+    opacity: .8;
+    margin-top: 25px;
+}
+
+/* THE LIV CAFE */
+
+.menu {
+    max-width: 900px;
+    margin: auto;
+    background: var(--cream);
+    border: 5px double var(--rose);
+    padding: 35px;
+    box-shadow: 6px 7px 0 #E88EAE30;
+}
+
+.menu h3 {
+    text-align: center;
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.menu-label {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.menu-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin: 25px 0;
+}
+
+.menu-category {
+    text-align: center;
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 2px;
+    border-top: 1px solid var(--rose);
+    padding-top: 18px;
+    margin-top: 20px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 18px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px dotted #EBCDD7;
+}
+
+.menu-item span:last-child {
+    color: var(--berry);
+    font-style: italic;
+}
+
+.menu-note {
+    background: var(--matcha);
+    padding: 15px;
+    text-align: center;
+    font-style: italic;
+}
+
+.cafe-photos {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 40px auto 0;
+}
+
+.cafe-photos .polaroid:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.cafe-photos .image-space {
+    aspect-ratio: 1 / 1;
+}
+
+/* LETTERBOXD WATCHLIST */
+
+.watchlist {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.movie {
+    background: white;
+    padding: 10px;
+    border: 1px solid #EBCDD7;
+    text-align: center;
+    box-shadow: 4px 5px 0 var(--matcha);
+    transition: .2s;
+}
+
+.movie:hover {
+    transform: translateY(-5px) rotate(-1deg);
+}
+
+.movie .image-space {
+    aspect-ratio: 2 / 3;
+}
+
+.movie h4 {
+    font-size: 20px;
+    font-weight: normal;
+    font-style: italic;
+    margin: 12px 0 5px;
+}
+
+.movie-year {
+    font-size: 12px;
+    color: var(--berry);
+    margin: 0 0 8px;
+}
+
+.film-rating {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 0;
+    border-bottom: 1px dashed var(--rose);
+    font-size: 15px;
+}
+
+.film-stars {
+    color: var(--berry);
+    white-space: nowrap;
+}
+
+.comfort-movie {
+    background: var(--pink);
+    padding: 25px;
+    border: 1px solid var(--rose);
+    text-align: center;
+    font-style: italic;
+    transform: rotate(-1deg);
+}
+
+.comfort-movie h3 {
+    margin: 15px 0;
+    font-size: 32px;
+}
+
+.cinema-details {
+    margin-top: 40px;
+}
+
+.letterboxd-link {
+    max-width: 300px;
+    margin: 35px auto 0;
+    text-align: center;
+}
+
+/* ANATOMY OF LIV */
+
+.anatomy {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: center;
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.anatomy-photo {
+    min-height: 380px;
+}
+
+.annotations {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.annotation-left::after {
+    content: " ⟶";
+    font-size: 25px;
+}
+
+.annotation-right::before {
+    content: "⟵ ";
+    font-size: 25px;
+}
+
+/* FASHION MOODBOARD */
+
+.moodboard {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.mood-card {
+    background: white;
+    padding: 10px;
+    box-shadow: 4px 5px 0 var(--matcha);
+    transform: rotate(-2deg);
+    transition: .2s;
+}
+
+.mood-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.mood-card:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.mood-card .image-space {
+    aspect-ratio: 1 / 1;
+}
+
+.mood-card p {
+    text-align: center;
+    font-style: italic;
+}
+
+/* PERSONAL DETAILS */
+
+.detail-card {
+    background: var(--cream);
+    padding: 25px;
+    border: 1px solid var(--rose);
+    box-shadow: 4px 5px 0 #71384E15;
+}
+
+.detail-card:nth-child(even) {
+    background: #F1F5E9;
+    border-color: #B8CBA4;
+}
+
+.detail-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--berry);
+}
+
+.detail-card h3 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.detail-card p {
+    font-size: 15px;
+}
+
+/* VISION BOARD */
+
+.vision-photo {
+    position: relative;
+    background: white;
+    padding: 12px;
+    transform: rotate(2deg);
+    box-shadow: 7px 9px 0 var(--matcha),
+                8px 12px 20px #71384E25;
+}
+
+.vision-photo .image-space {
+    min-height: 350px;
+}
+
+.vision-photo p {
+    text-align: center;
+    font-style: italic;
+}
+
+/* INSTRUCTION MANUAL */
+
+.manual {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: var(--cream);
+    border: 1px solid #A8BE91;
+    box-shadow: 7px 7px 0 #B8CBA4;
+}
+
+.manual-entry {
+    border-top: 1px dashed #B8CBA4;
+    padding: 18px 0;
+}
+
+.manual-entry h4 {
+    font-weight: normal;
+    font-size: 20px;
+    color: var(--dark);
+    margin: 0 0 8px;
+}
+
+.manual-entry p {
+    margin: 0;
+}
+
+/* QUESTIONABLE DECISIONS */
+
+.incident {
+    max-width: 750px;
+    margin: auto;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    padding: 35px;
+    transform: rotate(-1deg);
+    box-shadow: 6px 7px 0 #E88EAE40;
+}
+
+.classified {
+    display: inline-block;
+    border: 2px solid var(--berry);
+    color: var(--berry);
+    padding: 8px 12px;
+    font-size: 13px;
+    letter-spacing: 3px;
+    transform: rotate(-5deg);
+}
+
+/* A-Z ENCYCLOPEDIA */
+
+.alphabet {
+    display: grid;
+    grid-template-columns: repeat(13,1fr);
+    gap: 8px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.letter-button {
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    color: var(--dark);
+    font-size: 23px;
+    padding: 13px 5px;
+    transition: .2s;
+}
+
+.letter-button:nth-child(even) {
+    background: var(--matcha);
+}
+
+.letter-button:hover {
+    transform: translateY(-3px);
+}
+
+.letter-button.selected {
+    background: var(--berry);
+    color: white;
+}
+
+.alphabet-result {
+    max-width: 850px;
+    min-height: 170px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    box-shadow: 6px 6px 0 #E88EAE40;
+}
+
+.alphabet-result h3 {
+    margin: 0 0 15px;
+    font-size: 33px;
+}
+
+/* INTERACTIVE GAMES */
+
+.game-card {
+    background: var(--cream);
+    border: 1px solid var(--rose);
+    padding: 30px;
+    box-shadow: 5px 6px 0 #B9507820;
+}
+
+.game-card h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.game-description {
+    text-align: center;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.game-progress {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--berry);
+}
+
+.game-question {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.game-button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: var(--pink);
+    color: var(--text);
+    border: 1px solid var(--rose);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.game-button:nth-child(even) {
+    background: var(--matcha);
+}
+
+.game-button:hover:not(:disabled) {
+    background: var(--strawberry);
+}
+
+.game-button:disabled {
+    opacity: .65;
+    cursor: default;
+}
+
+.main-button {
+    display: block;
+    margin: 20px auto 0;
+    background: var(--berry);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.main-button:hover {
+    background: var(--dark);
+}
+
+.game-feedback {
+    background: var(--matcha);
+    padding: 15px;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.quiz-result {
+    background: var(--pink);
+    padding: 25px;
+    text-align: center;
+}
+
+.quiz-result h4 {
+    font-size: 27px;
+    font-style: italic;
+    font-weight: normal;
+    color: var(--dark);
+}
+
+/* FINAL NOTE */
+
+.final-note {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+    background: var(--cream);
+    padding: 35px;
+    border: 1px solid var(--rose);
+    box-shadow: 6px 7px 0 #71384E15;
+}
+
+.final-note h3 {
+    text-align: center;
+}
+
+.signature {
+    text-align: right;
+    font-size: 21px;
+    font-style: italic;
+    color: var(--berry);
+}
+
+/* ANIMATED HEARTS */
+
+.floating-heart {
+    position: fixed;
+    pointer-events: none;
+    color: var(--berry);
+    font-size: 25px;
+    z-index: 100;
+    animation: float-heart 1s ease-out forwards;
+}
+
+@keyframes float-heart {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-90px) scale(1.5);
+    }
+}
+
+/* ORIGINAL FOOTER */
+
+footer {
+    text-align: center;
+    background: var(--pink);
+    border-top: 1px solid var(--rose);
+    padding: 28px 20px;
+}
+
+.footer-title {
+    font-family: Georgia,serif;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 27px;
+    margin: 0 0 10px;
+}
+
+footer p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 6px 0;
+    line-height: normal;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width:800px) {
+
+    .two-columns,
+    .menu-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .three-columns,
+    .moodboard,
+    .watchlist {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .banner-heart,
+    .banner-star {
+        font-size: 35px;
+    }
+
+    .banner-heart {
+        left: 1%;
+    }
+
+    .banner-star {
+        right: 1%;
+    }
+
+    .alphabet {
+        grid-template-columns: repeat(7,1fr);
+    }
+
+    .annotations {
+        font-size: 14px;
+        gap: 30px;
+    }
+
+    .anatomy-photo {
+        min-height: 290px;
+    }
+
+    .cafe-photos {
+        gap: 15px;
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .astrology {
+        padding: 22px;
+    }
+
+    .astro-heading h3 {
+        font-size: 32px;
+    }
+
+    .astro-facts {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .astro-traits {
+        grid-template-columns: 1fr;
+    }
+
+    .vision-photo .image-space {
+        min-height: 250px;
+    }
+
+    .cafe-photos {
+        grid-template-columns: 1fr;
+        max-width: 260px;
+        gap: 30px;
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .top-strip {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .banner h1 {
+        letter-spacing: -1px;
+    }
+
+    .title-paper {
+        padding: 22px 10px;
+    }
+
+    .banner-subtitle {
+        font-size: 15px;
+    }
+
+    .id-content,
+    .three-columns,
+    .anatomy {
+        grid-template-columns: 1fr;
+    }
+
+    .annotations {
+        text-align: center;
+        gap: 10px;
+    }
+
+    .annotation-left::after,
+    .annotation-right::before {
+        content: " ♡ ";
+    }
+
+    .section {
+        padding: 35px 18px;
+    }
+
+    .paper,
+    .manual,
+    .incident,
+    .game-card,
+    .menu {
+        padding: 22px;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ORIGINAL HEADER -->
+
+<div class="top-strip">
+
+    <span>Vol. 01 — The Christmas Edition</span>
+    <span>December 2026 ♡</span>
+
+</div>
+
+<header class="banner">
+
+    <span class="banner-heart">♡</span>
+    <span class="banner-star">✧</span>
+
+    <div class="title-paper">
+
+        <h1>Liv, Laugh, Love</h1>
+
+        <p class="banner-subtitle">
+            A collection of all things Liv.
+        </p>
+
+    </div>
+
+    <p class="banner-note">
+        Special edition — one of one ♡
+    </p>
+
+</header>
+
+<nav>
+
+    <a href="index.html">Home</a>
+
+    <a class="active" href="encyclopedia.html">
+        The Encyclopedia
+    </a>
+
+    <a href="memories.html">Memories</a>
+
+    <a href="times.html">The Liv Times</a>
+
+    <a href="reasons.html">Reasons to Love Liv</a>
+
+    <a href="soundtrack.html">Soundtrack</a>
+
+    <a href="letter.html">A Letter</a>
+
+</nav>
+
+<div class="page-intro">
+
+    <span class="chapter">
+        CHAPTER 01 — THE PROFILE
+    </span>
+
+    <h2>The Liv Encyclopedia</h2>
+
+    <p>Everything there is to know about Liv.</p>
+
+</div>
+
+<!-- SECTION 1: OFFICIAL PROFILE -->
+
+<section class="section green">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>01 — THE BASICS</small>
+
+        <h2>The Official Olivia Profile</h2>
+
+    </div>
+
+    <div class="id-card">
+
+        <div class="id-header">
+
+            <span>OFFICIAL IDENTIFICATION CARD</span>
+            <span>NO. 021508</span>
+
+        </div>
+
+        <div class="id-content">
+
+            <div class="image-space id-photo">
+
+                <span class="placeholder">
+                    Liv's ID photo ♡
+                </span>
+
+                <img src="images/liv-id.jpg"
+                     alt="Olivia">
+
+            </div>
+
+            <div class="id-details">
+
+                <h3>Olivia</h3>
+
+                <p>
+                    <strong>Name:</strong>
+                    Olivia Rowan Kryk "Liv"
+                </p>
+
+                <p>
+                    <strong>Birthday:</strong>
+                    February 15, 2008
+                </p>
+
+                <p>
+                    <strong>Zodiac:</strong>
+                    Aquarius ♒
+                </p>
+
+                <p>
+                    <strong>Personality:</strong>
+                    Type B with a Type A checklist
+                </p>
+
+                <p>
+                    <strong>Siblings:</strong>
+                    Two older brothers and one sister
+                </p>
+
+                <p>
+                    <strong>Status:</strong>
+                    Irreplaceable
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="id-footer">
+
+            Lover girl, professional yapper
+            and a literal ball of sunshine.
+
+        </div>
+
+    </div>
+
+    <!-- ASTROLOGY FEATURE -->
+
+    <div class="astrology">
+
+        <div class="astro-heading">
+
+            <small>
+                THE ASTROLOGY EDIT • FEBRUARY 15TH
+            </small>
+
+            <h3>Written in the Stars</h3>
+
+            <p>The Aquarius girl ♡</p>
+
+        </div>
+
+        <div class="astro-symbol">
+
+            ♒
+
+            <span class="astro-star star-one">✧</span>
+
+            <span class="astro-star star-two">✦</span>
+
+            <span class="astro-star star-three">✧</span>
+
+        </div>
+
+        <p class="astro-keywords">
+
+            Independent · Unconventional · Free-spirited
+
+        </p>
+
+        <div class="astro-facts">
+
+            <div class="astro-fact">
+
+                <small>Element</small>
+                <span>Air</span>
+
+            </div>
+
+            <div class="astro-fact">
+
+                <small>Ruling Planet</small>
+                <span>Uranus</span>
+
+            </div>
+
+            <div class="astro-fact">
+
+                <small>Modality</small>
+                <span>Fixed</span>
+
+            </div>
+
+            <div class="astro-fact">
+
+                <small>Symbol</small>
+                <span>The Water Bearer</span>
+
+            </div>
+
+            <div class="astro-fact">
+
+                <small>Birthstone</small>
+                <span>Amethyst</span>
+
+            </div>
+
+            <div class="astro-fact">
+
+                <small>Birth Flower</small>
+                <span>Violet</span>
+
+            </div>
+
+        </div>
+
+        <div class="astro-description">
+
+            <p>
+                Born on February 15th, Liv is an Aquarius.
+                In astrology, Aquarius is known as the
+                independent thinker of the zodiac.
+                Aquarians are often associated with
+                originality, individuality and a love
+                of freedom. They tend to march to the
+                beat of their own drum and aren't afraid
+                to see the world a little differently.
+            </p>
+
+        </div>
+
+        <div class="astro-traits">
+
+            <div class="astro-trait-card">
+
+                <h4>Written in her favour ♡</h4>
+
+                <p>✧ Independent</p>
+                <p>✧ Open-minded</p>
+                <p>✧ Original</p>
+                <p>✧ Compassionate</p>
+                <p>✧ Forward-thinking</p>
+                <p>✧ Unapologetically herself</p>
+
+            </div>
+
+            <div class="astro-trait-card">
+
+                <h4>Her cosmic complications</h4>
+
+                <p>✧ Can be stubborn</p>
+                <p>✧ Needs her independence</p>
+                <p>✧ Unpredictable at times</p>
+                <p>✧ Dislikes being told what to do</p>
+                <p>✧ Can overthink things</p>
+                <p>✧ Doesn't always follow convention</p>
+
+            </div>
+
+        </div>
+
+        <div class="astro-compatibility">
+
+            <h4>Her Cosmic Matches</h4>
+
+            <p>
+                The signs traditionally considered
+                compatible with Aquarius.
+            </p>
+
+            <div class="zodiac-matches">
+
+                <div class="zodiac-match">
+                    <span>♊</span>
+                    <p>Gemini</p>
+                </div>
+
+                <div class="zodiac-match">
+                    <span>♎</span>
+                    <p>Libra</p>
+                </div>
+
+                <div class="zodiac-match">
+                    <span>♈</span>
+                    <p>Aries</p>
+                </div>
+
+                <div class="zodiac-match">
+                    <span>♐</span>
+                    <p>Sagittarius</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="two-columns"
+             style="margin:30px 0;">
+
+            <div class="polaroid tape">
+
+                <div class="image-space">
+
+                    <span class="placeholder">
+                        Amethyst birthstone ♡
+                    </span>
+
+                    <img src="images/liv-birthstone.jpg"
+                         alt="Amethyst">
+
+                </div>
+
+                <p>Amethyst — February's birthstone.</p>
+
+            </div>
+
+            <div class="polaroid tape"
+                 style="transform:rotate(3deg);">
+
+                <div class="image-space">
+
+                    <span class="placeholder">
+                        Violet birth flower ♡
+                    </span>
+
+                    <img src="images/liv-birthflower.jpg"
+                         alt="Violet flowers">
+
+                </div>
+
+                <p>Violet — February's birth flower.</p>
+
+            </div>
+
+        </div>
+
+        <div class="astro-note">
+
+            <h4>How Aquarius of her...</h4>
+
+            <p>
+                Liv has always had this ability to
+                do whatever makes her happy without
+                worrying too much about what everyone
+                else thinks. She's open-minded, always
+                down for something new and has such
+                a love for life. If that isn't Aquarius
+                energy, I don't know what is.
+            </p>
+
+            <p style="text-align:right;
+                      margin-top:15px;
+                      font-style:italic;">
+
+                — Sophie ♡
+
+            </p>
+
+        </div>
+
+        <p class="astro-disclaimer">
+
+            A little astrology for fun, not a rulebook
+            for who she is or who she should date.
+
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 2: THE LIV CAFE -->
+
+<section class="section cream">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>02 — HER FAVOURITES</small>
+
+        <h2>The Liv Café</h2>
+
+    </div>
+
+    <div class="menu">
+
+        <p class="menu-label">EST. 2008</p>
+
+        <h3>The Liv Café ♡</h3>
+
+        <p class="menu-label">
+            THE OFFICIAL MENU
+        </p>
+
+        <div class="menu-columns">
+
+            <div>
+
+                <div class="menu-category">
+                    THE BREAKFAST CLUB
+                </div>
+
+                <div class="menu-item">
+
+                    <span>
+                        Toasted everything bagel
+                        with cream cheese
+                    </span>
+
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Yogurt bowls</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-category">
+                    LUNCH & LATE NIGHTS
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Poké bowls</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Midnight McDonald's</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-category">
+                    MORE FAVOURITES
+                </div>
+
+                <div class="blank-lines">
+                    <!-- ADD MORE FOOD FAVOURITES -->
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="menu-category">
+                    SOMETHING TO DRINK
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Diet Coke</span>
+                    <span>House favourite</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Iced coffee</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Matcha</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Strawberry Açaí</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-category">
+                    THE EVENING MENU
+                </div>
+
+                <div class="menu-item">
+
+                    <span>White wine</span>
+                    <span>♡</span>
+
+                </div>
+
+                <div class="menu-item">
+
+                    <span>Coors Light</span>
+                    <span>♡</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="menu-note">
+
+            Made with love, always. ♡
+
+        </div>
+
+    </div>
+
+    <div class="cafe-photos">
+
+        <div class="polaroid tape">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Everything bagel photo
+                </span>
+
+                <img src="images/liv-bagel.jpg"
+                     alt="Everything bagel">
+
+            </div>
+
+            <p>The usual.</p>
+
+        </div>
+
+        <div class="polaroid tape">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Diet Coke photo
+                </span>
+
+                <img src="images/liv-dietcoke.jpg"
+                     alt="Diet Coke">
+
+            </div>
+
+            <p>Her one true love.</p>
+
+        </div>
+
+        <div class="polaroid tape">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Matcha photo
+                </span>
+
+                <img src="images/matcha.jpg"
+                     alt="Matcha">
+
+            </div>
+
+            <p>A little matcha moment.</p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 3: LETTERBOXD WATCHLIST -->
+
+<section class="section green">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>03 — THE FILM EDIT</small>
+
+        <h2>The Liv Cinema Club</h2>
+
+        <p>Life through Liv's Letterboxd.</p>
+
+    </div>
+
+    <p style="text-align:center;
+              font-size:11px;
+              letter-spacing:3px;
+              margin-bottom:25px;">
+
+        HER LETTERBOXD TOP FOUR
+
+    </p>
+
+    <div class="watchlist">
+
+        <div class="movie">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Before Sunrise poster
+                </span>
+
+                <img src="images/liv-movie1.png"
+                     alt="Before Sunrise">
+
+            </div>
+
+            <h4>Before Sunrise</h4>
+
+            <p class="movie-year">1995</p>
+
+        </div>
+
+        <div class="movie">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Normal People poster
+                </span>
+
+                <img src="images/liv-movie2.png"
+                     alt="Normal People">
+
+            </div>
+
+            <h4>Normal People</h4>
+
+            <p class="movie-year">2020</p>
+
+        </div>
+
+        <div class="movie">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Back to the Future poster
+                </span>
+
+                <img src="images/liv-movie3.png"
+                     alt="Back to the Future">
+
+            </div>
+
+            <h4>Back to the Future</h4>
+
+            <p class="movie-year">1985</p>
+
+        </div>
+
+        <div class="movie">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Silver Linings Playbook poster
+                </span>
+
+                <img src="images/liv-movie4.png"
+                     alt="Silver Linings Playbook">
+
+            </div>
+
+            <h4>Silver Linings Playbook</h4>
+
+            <p class="movie-year">2012</p>
+
+        </div>
+
+    </div>
+
+    <div class="two-columns cinema-details">
+
+        <div>
+
+            <div class="comfort-movie">
+
+                <p style="font-size:11px;
+                          letter-spacing:2px;">
+
+                    THE OFFICIAL COMFORT MOVIE
+
+                </p>
+
+                <h3>Silver Linings Playbook</h3>
+
+                <p style="font-size:25px;
+                          color:var(--berry);">
+
+                    ★★★★★
+
+                </p>
+
+                <p>
+                    As declared by Liv herself. ♡
+                </p>
+
+            </div>
+
+            <div class="paper"
+                 style="margin-top:30px;">
+
+                <h3>Other Favourites</h3>
+
+                <p>♡ Star Wars</p>
+
+                <div class="blank-lines">
+                    <!-- ADD MORE FAVOURITES -->
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="paper tape">
+
+            <h3>Recently Watched</h3>
+
+            <div class="film-rating">
+
+                <span>Cruel Intentions</span>
+
+                <span class="film-stars">
+                    ★★★★
+                </span>
+
+            </div>
+
+            <div class="film-rating">
+
+                <span>My Best Friend's Wedding</span>
+
+                <span class="film-stars">
+                    ★★★★½
+                </span>
+
+            </div>
+
+            <div class="film-rating">
+
+                <span>The Matrix</span>
+
+                <span class="film-stars">
+                    ★★★★½
+                </span>
+
+            </div>
+
+            <div class="film-rating">
+
+                <span>Silver Linings Playbook</span>
+
+                <span class="film-stars">
+                    ★★★★★
+                </span>
+
+            </div>
+
+            <h3 style="margin-top:30px;">
+                On Her Watchlist
+            </h3>
+
+            <p>♡ Notting Hill</p>
+
+            <p>♡ Eyes Wide Shut</p>
+
+            <div class="blank-lines">
+                <!-- ADD MORE WATCHLIST MOVIES -->
+            </div>
+
+            <p style="font-size:11px;
+                      font-style:italic;">
+
+                From Liv's Letterboxd,
+                December 2026.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="letterboxd-link">
+
+        <a href="https://letterboxd.com/oliviakryk/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="main-button">
+
+            Visit Liv's Letterboxd ♡
+
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 4: ANATOMY OF LIV -->
+
+<section class="section pink">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>04 — A CLOSER LOOK</small>
+
+        <h2>The Anatomy of Liv</h2>
+
+        <p>A very unofficial scientific study.</p>
+
+    </div>
+
+    <div class="anatomy">
+
+        <div class="annotations">
+
+            <div class="annotation-left">
+
+                A brain full of YOLO ideas
+
+            </div>
+
+            <div class="annotation-left">
+
+                The purest heart
+
+            </div>
+
+            <div class="annotation-left">
+
+                An impeccable taste in jeans
+
+            </div>
+
+        </div>
+
+        <div class="polaroid tape">
+
+            <div class="image-space anatomy-photo">
+
+                <span class="placeholder">
+
+                    Full-body photo of Liv ♡
+
+                </span>
+
+                <img src="images/liv-anatomy.jpg"
+                     alt="Olivia">
+
+            </div>
+
+            <p>The one and only.</p>
+
+        </div>
+
+        <div class="annotations">
+
+            <div class="annotation-right">
+
+                Always ready to yap
+
+            </div>
+
+            <div class="annotation-right">
+
+                Diet Coke powered
+
+            </div>
+
+            <div class="annotation-right">
+
+                Always down for an adventure
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 5: THE OLIVIA AESTHETIC -->
+
+<section class="section gingham">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>05 — THE WARDROBE</small>
+
+        <h2>The Olivia Aesthetic</h2>
+
+        <p>Downtown girl meets clean girl.</p>
+
+    </div>
+
+    <div class="moodboard" id="moodboard"></div>
+
+    <div class="two-columns"
+         style="margin-top:40px;">
+
+        <div class="paper tape">
+
+            <h3>Her Shopping Directory</h3>
+
+            <p>♡ Sephora</p>
+
+            <p>♡ Brandy Melville</p>
+
+            <p>♡ Aritzia</p>
+
+            <div class="blank-lines">
+                <!-- ADD MORE STORES -->
+            </div>
+
+        </div>
+
+        <div class="paper tape>
+
+            <h3 style="margin-top:30px;">
+                Her Signature Scent
+            </h3>
+
+            <div class="blank-lines">
+               KAYALI 
+               VANILLA | 28 Eau de Parfum
+               (Sephora)
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+<section class="section pink">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>06 — THE FUTURE</small>
+
+        <h2>The Liv Vision Board</h2>
+
+        <p>
+            A little glimpse into the life
+            she's dreaming of.
+        </p>
+
+    </div>
+
+    <div class="two-columns">
+
+        <div class="paper tape">
+
+            <h3>Liv in Ten Years</h3>
+
+            <p><strong>Dream city</strong></p>
+
+            <p>Anywhere in the city.</p>
+
+            <p><strong>Dream career</strong></p>
+
+            <p>Possibly a teacher.</p>
+
+            <p>
+                <strong>Dream travel destinations</strong>
+            </p>
+
+            <div class="blank-lines">
+                <!-- ADD TRAVEL DESTINATIONS -->
+            </div>
+
+            <p><strong>Her dream lifestyle</strong></p>
+
+            <div class="blank-lines">
+                <!-- ADD DREAM LIFESTYLE -->
+            </div>
+
+        </div>
+
+        <div>
+
+            <div class="vision-photo tape">
+
+                <div class="image-space">
+
+                    <span class="placeholder">
+
+                        Liv's future vision board ♡
+
+                    </span>
+
+                    <img src="images/liv-future.jpg"
+                         alt="Olivia's future vision board">
+
+                </div>
+
+                <p>Her future looks good on her.</p>
+
+            </div>
+
+            <div class="paper"
+                 style="margin-top:35px;">
+
+                <h3>Her Dream Apartment</h3>
+
+                <div class="blank-lines">
+                    <!-- ADD DREAM APARTMENT -->
+                </div>
+
+                <h3 style="margin-top:30px;">
+                    Things on Her Bucket List
+                </h3>
+
+                <div class="blank-lines">
+                    <!-- ADD BUCKET LIST -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 8: INSTRUCTION MANUAL -->
+
+<section class="section green">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>07 — IMPORTANT INFORMATION</small>
+
+        <h2>The Unofficial Liv Instruction Manual</h2>
+
+    </div>
+
+    <div class="manual">
+
+        <p style="text-align:center;
+                  font-size:11px;
+                  letter-spacing:2px;">
+
+            OWNER'S MANUAL • 2026 EDITION
+
+        </p>
+
+        <h3 style="text-align:center;">
+
+            How to Care for Your Liv
+
+        </h3>
+
+        <div class="manual-entry">
+
+            <h4>01. Recommended activities</h4>
+
+            <p>
+                Shopping, spontaneous car rides,
+                going for walks, a good pregame
+                and midnight McDonald's.
+            </p>
+
+        </div>
+
+        <div class="manual-entry">
+
+            <h4>02. Communication settings</h4>
+
+            <p>
+                Some conversations simply cannot
+                happen over text. FaceTime is required.
+            </p>
+
+        </div>
+
+        <div class="manual-entry">
+
+            <h4>03. Operating system</h4>
+
+            <p>
+                Very Type B, but there will
+                always be a daily checklist.
+            </p>
+
+        </div>
+
+        <div class="manual-entry">
+
+            <h4>04. Emergency instructions</h4>
+
+            <div class="blank-lines">
+                <!-- ADD WHAT CHEERS HER UP -->
+            </div>
+
+        </div>
+
+        <div class="manual-entry">
+
+            <h4>05. Additional warnings</h4>
+
+            <div class="blank-lines">
+                <!-- ADD FUNNY WARNINGS -->
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 9: QUESTIONABLE DECISIONS -->
+
+<section class="section gingham">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>08 — CONFIDENTIAL</small>
+
+        <h2>Liv's Questionable Decisions</h2>
+
+    </div>
+
+    <div class="incident">
+
+        <span class="classified">CLASSIFIED</span>
+
+        <h3>The Silly String Incident</h3>
+
+        <p>
+            An evil man's house, two girls
+            and some silly string.
+        </p>
+
+        <p><strong>Mastermind:</strong> Olivia</p>
+
+        <p><strong>Accomplice:</strong> Sophie</p>
+
+        <p>
+            <strong>Whose idea was it?</strong>
+            Hers, obviously.
+        </p>
+
+        <p><strong>Reason:</strong> For the plot.</p>
+
+        <p style="text-align:right;font-style:italic;">
+
+            You genuinely had to be there. ♡
+
+        </p>
+
+    </div>
+
+    <div class="paper tape"
+         style="max-width:750px;margin:40px auto 0;">
+
+        <h3>Additional Incidents</h3>
+
+        <div class="blank-lines">
+            <!-- ADD MORE FUNNY STORIES -->
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 10: A-Z ENCYCLOPEDIA -->
+
+<section class="section cream">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>09 — FROM A TO Z</small>
+
+        <h2>The A–Z of Liv</h2>
+
+        <p>
+            Click a letter to explore the encyclopedia.
+        </p>
+
+    </div>
+
+    <div class="alphabet" id="alphabet"></div>
+
+    <div class="alphabet-result" aria-live="polite">
+
+        <h3 id="letter-title">A — Aquarius</h3>
+
+        <p id="letter-description">
+
+            February 15th. Our favourite Aquarius.
+
+        </p>
+
+        <p style="text-align:right;font-size:25px;">
+
+            ♡
+
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 11: INTERACTIVE GAMES -->
+
+<section class="section pink">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>10 — A LITTLE ENTERTAINMENT</small>
+
+        <h2>The Liv Games</h2>
+
+    </div>
+
+    <div class="two-columns">
+
+        <div class="game-card">
+
+            <h3>Which Liv Are You?</h3>
+
+            <p class="game-description">
+
+                The lover girl, the academic weapon
+                or the girl doing everything for the plot?
+
+            </p>
+
+            <div id="personality-game">
+
+                <button class="main-button"
+                        onclick="startPersonality()">
+
+                    Take the quiz ♡
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="game-card">
+
+            <h3>Would Liv Approve?</h3>
+
+            <p class="game-description">
+
+                How well do you know Olivia?
+
+            </p>
+
+            <div id="approval-game">
+
+                <button class="main-button"
+                        onclick="startApproval()">
+
+                    Play the game ♡
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ORIGINAL FOOTER: page ends after section 11 -->
+
+<footer>
+
+    <h2 class="footer-title">
+
+        Liv, Laugh, Love
+
+    </h2>
+
+    <p>Made with love by Sophie</p>
+
+    <p>Christmas 2026 ♡</p>
+
+</footer>
+
+<script>
+
+/* ANIMATED HEARTS */
+
+function createHeart(x,y) {
+
+    if(window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches) return;
+
+    const heart = document.createElement("span");
+
+    heart.className = "floating-heart";
+
+    heart.textContent = "♡";
+
+    heart.style.left = x + "px";
+
+    heart.style.top = y + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(),1000);
+
+}
+
+/* FASHION MOODBOARD */
+
+const moodboardItems = [
+
+    ["Rhode","rhode.jpg"],
+
+    ["Brandy Melville","brandy.jpg"],
+
+    ["Aritzia","aritzia.jpg"],
+
+    ["A good pair of jeans","liv-jeans.jpg"],
+
+    ["Sephora","sephora.jpg"],
+
+    ["Downtown girl energy","city.jpg"]
+
+];
+
+moodboardItems.forEach(function(item) {
+
+    const card = document.createElement("div");
+
+    card.className = "mood-card";
+
+    card.innerHTML =
+        '<div class="image-space">' +
+        '<span class="placeholder">' +
+        item[0] + ' ♡</span>' +
+        '<img src="images/' + item[1] +
+        '" alt="' + item[0] +
+        '">' +
+        '</div><p>' + item[0] + '</p>';
+
+    document.getElementById("moodboard")
+        .appendChild(card);
+
+});
+
+
+/* PHOTO FILE COMPATIBILITY
+   Looks in the images folder first, then beside this HTML file.
+   Supports common extensions and alternate names from the earlier page. */
+const photoAliases = {
+  'liv-id': ['liv-id', 'liv'],
+  'liv-birthstone': ['liv-birthstone', 'amethyst', 'birthstone'],
+  'liv-birthflower': ['liv-birthflower', 'liv-flower', 'violet', 'birthflower', 'flower'],
+  'liv-bagel': ['liv-bagel', 'everything-bagel', 'bagel'],
+  'liv-dietcoke': ['liv-dietcoke', 'liv-diet-coke', 'diet-coke', 'dietcoke', 'coke', 'liv-coke'],
+  'liv-matcha': ['liv-matcha', 'matcha'],
+  'liv-movie1': ['liv-movie1', 'liv-movie-1', 'movie1', 'before-sunrise'],
+  'liv-movie2': ['liv-movie2', 'liv-movie-2', 'movie2', 'normal-people'],
+  'liv-movie3': ['liv-movie3', 'liv-movie-3', 'movie3', 'back-to-the-future'],
+  'liv-movie4': ['liv-movie4', 'liv-movie-4', 'movie4', 'silver-linings'],
+  'liv-anatomy': ['liv-anatomy', 'anatomy'],
+  'rhode': ['rhode', 'liv-rhode'],
+  'brandy': ['brandy', 'liv-brandy', 'brandy-melville'],
+  'aritzia': ['aritzia', 'liv-aritzia'],
+  'liv-jeans': ['liv-jeans', 'jeans'],
+  'sephora': ['sephora', 'liv-sephora'],
+  'city': ['city', 'city-girl', 'liv-city'],
+  'liv-future': ['liv-future', 'future', 'vision-board', 'liv-vision']
+};
+function loadLivPhoto(img) {
+  const initial = img.getAttribute('src');
+  const stem = initial.split('/').pop().replace(/\.[^.]+$/, '');
+  const names = photoAliases[stem] || [stem];
+  const extensions = ['jpg','png','jpeg','webp','JPG','PNG','JPEG','jfif','avif','gif'];
+  const candidates = [...new Set([initial, ...['images/', '', 'Images/'].flatMap(folder =>
+    names.flatMap(name => extensions.map(ext => folder + name + '.' + ext)))])];
+  let index = 0;
+  img.removeAttribute('onerror');
+  const placeholder = img.parentElement.querySelector('.placeholder');
+  function showPhoto() {
+    img.style.display = '';
+    if (placeholder) placeholder.style.display = 'none';
+  }
+  function nextPhoto() {
+    index++;
+    if (index < candidates.length) {
+      img.src = candidates[index];
+    } else {
+      img.style.display = 'none';
+      if (placeholder) {
+        placeholder.style.display = '';
+        placeholder.title = 'Photo not found: ' + initial;
+      }
+    }
+  }
+  img.addEventListener('load', showPhoto);
+  img.addEventListener('error', nextPhoto);
+  if (img.complete) {
+    if (img.naturalWidth > 0) showPhoto();
+    else nextPhoto();
+  }
+}
+document.querySelectorAll('.image-space img').forEach(loadLivPhoto);
+
+/* A-Z ENCYCLOPEDIA */
+
+const alphabetEntries = [
+
+    ["A","Aquarius",
+    "February 15th. Our favourite Aquarius."],
+
+    ["B","Brandy Melville",
+    "A little Olivia wardrobe essential."],
+
+    ["C","Charlotte York",
+    "A lover girl at heart."],
+
+    ["D","Diet Coke",
+    "The drink of choice."],
+
+    ["E","Everything Bagel",
+    "Toasted with cream cheese."],
+
+    ["F","FaceTime",
+    "Because texting isn't enough."],
+
+    ["G","Generosity",
+    "One of her best qualities."],
+
+    ["H","Heart of Gold",
+    "She cares so deeply about her friends."],
+
+    ["I","Iced Coffee",
+    "A favourite."],
+
+    ["J","Jeans",
+    "There is always room for another pair."],
+
+    ["K","Kindness",
+    "Something that comes so naturally to her."],
+
+    ["L","Lover Girl",
+    "Even during her man-hating era."],
+
+    ["M","Midnight McDonald's",
+    "A very important activity."],
+
+    ["N","Normal People",
+    "One of her favourite shows."],
+
+    ["O","Outfits",
+    "A closet I would happily raid."],
+
+    ["P","Plot",
+    "Do it for the plot."],
+
+    ["Q","Questionable Decisions",
+    "See the classified incident report."],
+
+    ["R","Rhode",
+    "A beauty favourite."],
+
+    ["S","Star Wars",
+    "One of her cinematic favourites."],
+
+    ["T","Type B",
+    "With a daily checklist."],
+
+    ["U","Understanding",
+    "You can tell her anything."],
+
+    ["V","Vibes",
+    "Downtown city girl."],
+
+    ["W","Work Ethic",
+    "Always working to get that coin."],
+
+    ["X","XOXO",
+    "All the love in the world."],
+
+    ["Y","YOLO",
+    "The Olivia philosophy."],
+
+    ["Z","Zodiac",
+    "Our favourite Aquarius girl. ♒"]
+
+];
+
+alphabetEntries.forEach(function(entry,index) {
+
+    const button = document.createElement("button");
+
+    button.className = "letter-button";
+
+    button.textContent = entry[0];
+
+    button.setAttribute(
+        "aria-label",
+        entry[0] + " for " + entry[1]
+    );
+
+    button.setAttribute(
+        "aria-pressed",
+        index === 0
+    );
+
+    if(index === 0) {
+
+        button.classList.add("selected");
+
+    }
+
+    button.onclick = function(event) {
+
+        document.querySelectorAll(".letter-button")
+            .forEach(function(item) {
+
+                item.classList.remove("selected");
+
+                item.setAttribute(
+                    "aria-pressed","false"
+                );
+
+            });
+
+        button.classList.add("selected");
+
+        button.setAttribute("aria-pressed","true");
+
+        document.getElementById("letter-title")
+            .textContent = entry[0] + " — " + entry[1];
+
+        document.getElementById("letter-description")
+            .textContent = entry[2];
+
+        createHeart(event.clientX,event.clientY);
+
+    };
+
+    document.getElementById("alphabet")
+        .appendChild(button);
+
+});
+
+/* PERSONALITY QUIZ */
+
+const personalityQuestions = [
+
+    {
+        question: "What's your ideal Friday night?",
+
+        answers: [
+
+            ["A cute date.","lover"],
+
+            ["Absolutely no men.","hater"],
+
+            ["Going out with no real plan.","yolo"],
+
+            ["Finishing my checklist.","academic"],
+
+            ["A night with my girls.","friend"]
+
+        ]
+    },
+
+    {
+        question: "Your friend has boy drama. What do you do?",
+
+        answers: [
+
+            ["Try to understand both sides.","lover"],
+
+            ["Tell her she deserves better.","hater"],
+
+            ["Suggest a spontaneous adventure.","yolo"],
+
+            ["Help her figure out a plan.","academic"],
+
+            ["Listen to absolutely everything.","friend"]
+
+        ]
+    },
+
+    {
+        question: "You have an entire day free. What's the plan?",
+
+        answers: [
+
+            ["Watch something romantic.","lover"],
+
+            ["Enjoy my own company.","hater"],
+
+            ["Shopping and a random car ride.","yolo"],
+
+            ["Get my life organised.","academic"],
+
+            ["Call my friends and make plans.","friend"]
+
+        ]
+    },
+
+    {
+        question: "Which sounds most like you?",
+
+        answers: [
+
+            ["I still believe in love.","lover"],
+
+            ["I'm so done with men.","hater"],
+
+            ["Do it for the plot.","yolo"],
+
+            ["Let me add that to my checklist.","academic"],
+
+            ["Call me and tell me everything.","friend"]
+
+        ]
+    },
+
+    {
+        question: "What matters most to you?",
+
+        answers: [
+
+            ["Finding something genuine.","lover"],
+
+            ["Protecting my peace.","hater"],
+
+            ["Making memories.","yolo"],
+
+            ["Reaching my goals.","academic"],
+
+            ["Making my friends feel loved.","friend"]
+
+        ]
+    }
+
+];
+
+const personalityResults = {
+
+    lover: [
+
+        "The Charlotte Liv",
+
+        "A lover girl at heart. You still believe in romance."
+
+    ],
+
+    hater: [
+
+        "The Man-Hater Liv",
+
+        "Men are temporarily cancelled."
+
+    ],
+
+    yolo: [
+
+        "The YOLO Liv",
+
+        "Everything is an adventure and everything is for the plot."
+
+    ],
+
+    academic: [
+
+        "The Academic Weapon Liv",
+
+        "You've got your checklist, your goals and that coin to make."
+
+    ],
+
+    friend: [
+
+        "The Girls' Girl Liv",
+
+        "Your girls always have a place in your heart."
+
+    ]
+
+};
+
+let personalityIndex = 0;
+
+let personalityScores = {};
+
+function startPersonality() {
+
+    personalityIndex = 0;
+
+    personalityScores = {
+
+        lover:0,
+
+        hater:0,
+
+        yolo:0,
+
+        academic:0,
+
+        friend:0
+
+    };
+
+    showPersonality();
+
+}
+
+function showPersonality() {
+
+    const game =
+        document.getElementById("personality-game");
+
+    if(personalityIndex >= personalityQuestions.length) {
+
+        const highest =
+            Math.max(...Object.values(personalityScores));
+
+        const winners =
+            Object.keys(personalityScores).filter(
+
+                key => personalityScores[key] === highest
+
+            );
+
+        let title;
+
+        let description;
+
+        if(winners.length === 1) {
+
+            title = personalityResults[winners[0]][0];
+
+            description =
+                personalityResults[winners[0]][1];
+
+        } else {
+
+            title = "A Little Bit of Every Liv";
+
+            description = "You're a mix of " +
+
+                winners.map(
+
+                    key => personalityResults[key][0]
+
+                ).join(" and ") + ".";
+
+        }
+
+        game.innerHTML =
+
+            '<div class="quiz-result">' +
+
+            '<div style="font-size:40px;">♡</div>' +
+
+            '<h4>' + title + '</h4>' +
+
+            '<p>' + description + '</p></div>' +
+
+            '<button class="main-button" ' +
+
+            'onclick="startPersonality()">' +
+
+            'Take it again</button>';
+
+        return;
+
+    }
+
+    const current =
+        personalityQuestions[personalityIndex];
+
+    game.innerHTML =
+
+        '<p class="game-progress">QUESTION ' +
+
+        (personalityIndex + 1) + ' OF ' +
+
+        personalityQuestions.length + '</p>' +
+
+        '<p class="game-question">' +
+
+        current.question + '</p>';
+
+    current.answers.forEach(function(answer) {
+
+        const button = document.createElement("button");
+
+        button.className = "game-button";
+
+        button.textContent = answer[0];
+
+        button.onclick = function(event) {
+
+            personalityScores[answer[1]]++;
+
+            personalityIndex++;
+
+            createHeart(event.clientX,event.clientY);
+
+            showPersonality();
+
+        };
+
+        game.appendChild(button);
+
+    });
+
+}
+
+/* WOULD LIV APPROVE? */
+
+const approvalQuestions = [
+
+    [
+
+        "Going shopping when your closet is already full.",
+
+        true,
+
+        "There's always room for another cute outfit."
+
+    ],
+
+    [
+
+        "Cancelling on your friends every time your boyfriend is free.",
+
+        false,
+
+        "Your friends still exist."
+
+    ],
+
+    [
+
+        "Seeing a guy purely for the plot.",
+
+        true,
+
+        "At least there will be a story to tell."
+
+    ],
+
+    [
+
+        "Driving painfully slowly.",
+
+        false,
+
+        "Immediate disapproval."
+
+    ],
+
+    [
+
+        "Doing something you love even if other people judge you.",
+
+        true,
+
+        "Do what makes you happy."
+
+    ],
+
+    [
+
+        "A spontaneous midnight McDonald's run.",
+
+        true,
+
+        "Obviously."
+
+    ],
+
+    [
+
+        "Being inconsiderate towards your friends.",
+
+        false,
+
+        "Absolutely not."
+
+    ],
+
+    [
+
+        "Calling someone on FaceTime just to yap.",
+
+        true,
+
+        "Always."
+
+    ]
+
+];
+
+let approvalIndex = 0;
+
+let approvalScore = 0;
+
+function startApproval() {
+
+    approvalIndex = 0;
+
+    approvalScore = 0;
+
+    showApproval();
+
+}
+
+function showApproval() {
+
+    const game =
+        document.getElementById("approval-game");
+
+    if(approvalIndex >= approvalQuestions.length) {
+
+        let message =
+
+            approvalScore === approvalQuestions.length
+
+            ? "You're officially fluent in Olivia."
+
+            : approvalScore >= 5
+
+            ? "You know your Liv pretty well."
+
+            : "Time for another FaceTime debrief.";
+
+        game.innerHTML =
+
+            '<div class="quiz-result">' +
+
+            '<div style="font-size:40px;">♡</div>' +
+
+            '<h4>' + approvalScore + ' / ' +
+
+            approvalQuestions.length + '</h4>' +
+
+            '<p>' + message + '</p></div>' +
+
+            '<button class="main-button" ' +
+
+            'onclick="startApproval()">' +
+
+            'Play again</button>';
+
+        return;
+
+    }
+
+    const current = approvalQuestions[approvalIndex];
+
+    game.innerHTML =
+
+        '<p class="game-progress">SCENARIO ' +
+
+        (approvalIndex + 1) + ' OF ' +
+
+        approvalQuestions.length + '</p>' +
+
+        '<p class="game-question">' +
+
+        current[0] + '</p>' +
+
+        '<button class="game-button approval-answer" ' +
+
+        'onclick="answerApproval(true)">' +
+
+        'Liv approved ♡</button>' +
+
+        '<button class="game-button approval-answer" ' +
+
+        'onclick="answerApproval(false)">' +
+
+        'Absolutely not</button>' +
+
+        '<div id="approval-feedback" ' +
+
+        'aria-live="polite"></div>';
+
+}
+
+function answerApproval(choice) {
+
+    const current = approvalQuestions[approvalIndex];
+
+    const correct = choice === current[1];
+
+    if(correct) approvalScore++;
+
+    document.querySelectorAll(".approval-answer")
+
+        .forEach(button => button.disabled = true);
+
+    document.getElementById("approval-feedback")
+
+        .innerHTML =
+
+        '<div class="game-feedback"><strong>' +
+
+        (correct ? "Correct! ♡" : "Not quite!") +
+
+        '</strong><br>' + current[2] + '</div>' +
+
+        '<button class="main-button" ' +
+
+        'onclick="nextApproval()">Next</button>';
+
+}
+
+function nextApproval() {
+
+    approvalIndex++;
+
+    showApproval();
+
+}
+
+</script>
+
+</body>
+</html>

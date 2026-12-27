@@ -1,0 +1,3042 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reasons to Love Liv | Liv, Laugh, Love</title>
+
+<style>
+
+:root {
+    --pink:#FCE4EC;
+    --strawberry:#F6B9CF;
+    --rose:#E88EAE;
+    --berry:#B95078;
+    --matcha:#DCE8C8;
+    --cream:#FFF9F5;
+    --text:#71384E;
+    --dark:#913C60;
+    --green:#526744;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    background-color:var(--cream);
+    color:var(--text);
+    font-family:Georgia,"Times New Roman",serif;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+button {
+    font-family:inherit;
+    cursor:pointer;
+}
+
+/* ORIGINAL BANNER */
+
+.top-strip {
+    display:flex;
+    justify-content:space-between;
+    background:var(--matcha);
+    color:#526744;
+    padding:10px 6%;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.banner {
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+    padding:38px 20px 30px;
+    background-color:var(--strawberry);
+    background-image:
+        linear-gradient(90deg,#E88EAE 1px,transparent 1px),
+        linear-gradient(#E88EAE 1px,transparent 1px);
+    background-size:24px 24px;
+    border-bottom:1px solid var(--rose);
+}
+
+.title-paper {
+    position:relative;
+    background:var(--pink);
+    max-width:790px;
+    margin:12px auto;
+    padding:25px 30px 22px;
+    transform:rotate(-1.5deg);
+    box-shadow:4px 6px 0 #B9507820;
+    border:1px solid #E7A0BA;
+}
+
+.title-paper::before {
+    content:"";
+    position:absolute;
+    top:-15px;
+    left:calc(50% - 65px);
+    width:130px;
+    height:29px;
+    background:#DCE8C8DD;
+    transform:rotate(4deg);
+    z-index:2;
+}
+
+.banner h1 {
+    font-family:Georgia,serif;
+    font-size:clamp(43px,7vw,88px);
+    font-style:italic;
+    font-weight:normal;
+    letter-spacing:-3px;
+    color:var(--dark);
+    margin:0;
+    line-height:1.2;
+}
+
+.banner-subtitle {
+    font-size:18px;
+    font-style:italic;
+    margin:8px 0 0;
+}
+
+.banner-heart {
+    position:absolute;
+    font-size:85px;
+    color:var(--pink);
+    transform:rotate(-20deg);
+    left:5%;
+    top:25px;
+}
+
+.banner-star {
+    position:absolute;
+    font-size:65px;
+    color:var(--pink);
+    right:6%;
+    top:35px;
+    transform:rotate(12deg);
+}
+
+.banner-note {
+    font-size:14px;
+    font-style:italic;
+    transform:rotate(2deg);
+    margin:18px 0 0;
+}
+
+/* ORIGINAL NAVIGATION */
+
+nav {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    background:var(--cream);
+    border-bottom:1px solid var(--rose);
+    padding:15px 10px;
+    gap:10px 24px;
+}
+
+nav a {
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:5px 0;
+    border-bottom:1px solid transparent;
+    transition:.2s;
+}
+
+nav a:hover,
+nav .active {
+    color:var(--berry);
+    border-bottom:1px solid var(--berry);
+}
+
+/* PAGE INTRODUCTION */
+
+.page-intro {
+    position:relative;
+    text-align:center;
+    padding:55px 20px;
+    overflow:hidden;
+}
+
+.chapter {
+    display:inline-block;
+    padding:8px 16px;
+    background:var(--matcha);
+    color:var(--green);
+    font-size:11px;
+    letter-spacing:3px;
+    margin-bottom:20px;
+    transform:rotate(-2deg);
+}
+
+.page-intro h2 {
+    font-size:clamp(40px,7vw,78px);
+    font-weight:normal;
+    font-style:italic;
+    color:var(--dark);
+    margin:10px 0;
+    letter-spacing:-2px;
+}
+
+.page-intro p {
+    font-size:18px;
+    font-style:italic;
+    line-height:1.8;
+}
+
+.intro-hearts {
+    font-size:25px;
+    color:var(--rose);
+    letter-spacing:12px;
+    margin-top:25px;
+}
+
+/* GENERAL STYLING */
+
+.section {
+    padding:65px 25px;
+    border-bottom:1px solid #EBCDD7;
+}
+
+.inner {
+    max-width:1080px;
+    margin:auto;
+}
+
+.cream {
+    background:var(--cream);
+}
+
+.pink {
+    background:var(--pink);
+}
+
+.green {
+    background:var(--matcha);
+}
+
+.gingham {
+    background-color:var(--pink);
+    background-image:
+        repeating-linear-gradient(
+            0deg,transparent 0 15px,
+            #E88EAE30 15px 30px
+        ),
+        repeating-linear-gradient(
+            90deg,transparent 0 15px,
+            #E88EAE30 15px 30px
+        );
+}
+
+.heading {
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.heading small {
+    font-size:11px;
+    letter-spacing:3px;
+}
+
+.heading h2 {
+    font-size:clamp(32px,5vw,53px);
+    font-weight:normal;
+    font-style:italic;
+    color:var(--dark);
+    margin:12px 0;
+}
+
+.heading p {
+    font-style:italic;
+    line-height:1.8;
+}
+
+.paper {
+    position:relative;
+    background:var(--cream);
+    padding:30px;
+    border:1px solid #DABBC7;
+    box-shadow:5px 6px 0 #71384E15;
+}
+
+.tape::before {
+    content:"";
+    position:absolute;
+    top:-12px;
+    left:calc(50% - 45px);
+    width:90px;
+    height:25px;
+    background:#D8BF9DDD;
+    transform:rotate(5deg);
+    z-index:3;
+}
+
+.blank-lines {
+    min-height:110px;
+    background-image:repeating-linear-gradient(
+        transparent 0px,
+        transparent 29px,
+        #DABBC7 29px,
+        #DABBC7 30px
+    );
+    line-height:30px;
+}
+
+.signature {
+    font-style:italic;
+    color:var(--berry);
+    margin-top:20px;
+}
+
+.image-space {
+    position:relative;
+    overflow:hidden;
+    background:#F2DDE5;
+    min-height:120px;
+}
+
+.image-space img {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+
+.placeholder {
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:15px;
+    font-style:italic;
+    color:var(--berry);
+}
+
+.polaroid {
+    position:relative;
+    background:white;
+    padding:12px;
+    box-shadow:7px 9px 0 var(--matcha),
+               8px 12px 20px #71384E15;
+}
+
+.polaroid p {
+    text-align:center;
+    font-size:14px;
+    font-style:italic;
+    line-height:1.7;
+}
+
+/* SECTION 1: OPEN WHEN */
+
+.envelope-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px 25px;
+}
+
+.envelope-item {
+    text-align:center;
+}
+
+.envelope-button {
+    width:100%;
+    border:0;
+    background:transparent;
+    color:var(--text);
+    padding:0;
+}
+
+.envelope {
+    position:relative;
+    width:100%;
+    aspect-ratio:1.55;
+    background:#F6B9CF;
+    border:1px solid #D58CA8;
+    box-shadow:5px 7px 0 #71384E15;
+    perspective:800px;
+    transition:transform .3s;
+}
+
+.envelope-item:nth-child(even) .envelope {
+    background:#C6D8AF;
+    border-color:#A7BE91;
+}
+
+.envelope-button:hover .envelope {
+    transform:translateY(-7px) rotate(-2deg);
+}
+
+.envelope-bottom {
+    position:absolute;
+    inset:0;
+    background:#F3ABC5;
+    clip-path:polygon(
+        0 100%,50% 35%,100% 100%
+    );
+    z-index:2;
+}
+
+.envelope-item:nth-child(even) .envelope-bottom {
+    background:#B9CEA0;
+}
+
+.envelope-flap {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#FCE4EC;
+    clip-path:polygon(0 0,100% 0,50% 60%);
+    transform-origin:top;
+    transition:transform .5s;
+    z-index:3;
+}
+
+.envelope-item:nth-child(even) .envelope-flap {
+    background:#E9F0DE;
+}
+
+.wax-seal {
+    position:absolute;
+    left:50%;
+    top:53%;
+    transform:translate(-50%,-50%);
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:var(--dark);
+    border:3px double #E88EAE;
+    color:var(--pink);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    z-index:4;
+    transition:opacity .3s;
+}
+
+.envelope-button[aria-expanded="true"] .envelope-flap {
+    transform:rotateX(180deg);
+    z-index:1;
+}
+
+.envelope-button[aria-expanded="true"] .wax-seal {
+    opacity:0;
+}
+
+.envelope-title {
+    display:block;
+    font-size:21px;
+    font-style:italic;
+    color:var(--dark);
+    margin:18px 0 8px;
+    line-height:1.4;
+}
+
+.envelope-hint {
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.letter-reveal {
+    background:var(--cream);
+    border:1px solid #DABBC7;
+    padding:25px;
+    margin-top:15px;
+    box-shadow:4px 5px 0 #71384E15;
+    font-size:16px;
+    line-height:1.9;
+    text-align:left;
+    animation:reveal-letter .5s ease;
+}
+
+.letter-reveal[hidden] {
+    display:none;
+}
+
+@keyframes reveal-letter {
+    from {
+        opacity:0;
+        transform:translateY(-15px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* SECTION 2: THROUGH MY EYES */
+
+.eyes-layout {
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:45px;
+    align-items:center;
+}
+
+.eyes-photo {
+    transform:rotate(-4deg);
+}
+
+.eyes-photo .image-space {
+    aspect-ratio:3 / 4;
+}
+
+.eyes-notes {
+    display:grid;
+    gap:20px;
+}
+
+.eye-note {
+    position:relative;
+    padding:22px 25px;
+    background:var(--cream);
+    border:1px solid #DABBC7;
+    box-shadow:4px 5px 0 #71384E12;
+}
+
+.eye-note:nth-child(even) {
+    transform:rotate(1deg);
+}
+
+.eye-note h3 {
+    font-size:25px;
+    font-style:italic;
+    font-weight:normal;
+    color:var(--dark);
+    margin:0 0 12px;
+}
+
+.eye-note p {
+    line-height:1.9;
+    margin:0;
+}
+
+.note-heart {
+    position:absolute;
+    right:15px;
+    top:10px;
+    color:var(--rose);
+    font-size:23px;
+}
+
+/* SECTION 3: THINGS I'VE LEARNED */
+
+.lessons-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.lesson {
+    position:relative;
+    background:var(--cream);
+    padding:35px;
+    border:1px solid #B8CBA4;
+    box-shadow:6px 7px 0 #52674415;
+}
+
+.lesson:nth-child(odd) {
+    transform:rotate(-1.5deg);
+}
+
+.lesson:nth-child(even) {
+    transform:rotate(1.5deg);
+}
+
+.lesson-number {
+    color:var(--berry);
+    font-size:12px;
+    letter-spacing:3px;
+}
+
+.lesson h3 {
+    font-size:30px;
+    font-weight:normal;
+    font-style:italic;
+    color:var(--dark);
+    margin:15px 0;
+}
+
+.lesson p {
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:0;
+}
+
+.lesson-decoration {
+    position:absolute;
+    right:20px;
+    top:20px;
+    font-size:25px;
+    color:var(--rose);
+}
+
+/* SECTION 4: IF LIV WERE */
+
+.moodboard {
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:30px 20px;
+}
+
+.mood-card {
+    position:relative;
+    background:white;
+    padding:10px 10px 15px;
+    box-shadow:5px 6px 0 #DCE8C8;
+    transform:rotate(-2deg);
+    transition:transform .3s;
+}
+
+.mood-card:nth-child(even) {
+    transform:rotate(2deg);
+}
+
+.mood-card:hover {
+    transform:rotate(0) translateY(-6px);
+}
+
+.mood-card .image-space {
+    aspect-ratio:1;
+}
+
+.sunset-colour {
+    aspect-ratio:1;
+    background:linear-gradient(
+        145deg,
+        #FFE58C,
+        #FFB583,
+        #F3A4C6
+    );
+}
+
+.mood-category {
+    display:block;
+    text-align:center;
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--berry);
+    margin:15px 0 8px;
+}
+
+.mood-answer {
+    display:block;
+    font-size:17px;
+    font-style:italic;
+    color:var(--dark);
+    text-align:center;
+    line-height:1.5;
+}
+
+/* SECTION 5: FRIENDSHIP LOVE LANGUAGE */
+
+.love-language-layout {
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+    gap:45px;
+    align-items:start;
+}
+
+.language-list {
+    display:grid;
+    gap:18px;
+}
+
+.language-card {
+    display:grid;
+    grid-template-columns:50px 1fr;
+    gap:15px;
+    align-items:start;
+    background:var(--cream);
+    border:1px solid #DABBC7;
+    padding:25px;
+}
+
+.language-icon {
+    font-size:32px;
+    color:var(--berry);
+    text-align:center;
+}
+
+.language-card h3 {
+    font-size:24px;
+    font-style:italic;
+    font-weight:normal;
+    color:var(--dark);
+    margin:0 0 12px;
+}
+
+.language-card p {
+    line-height:1.9;
+    margin:0;
+}
+
+.language-photos {
+    display:grid;
+    gap:35px;
+    padding:10px;
+}
+
+.language-photos .polaroid:first-child {
+    transform:rotate(4deg);
+}
+
+.language-photos .polaroid:last-child {
+    transform:rotate(-4deg);
+}
+
+.language-photos .image-space {
+    aspect-ratio:4 / 3;
+}
+
+/* SECTION 6: NEVER FORGET */
+
+.reminders-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    justify-content:center;
+}
+
+.reminder {
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:230px;
+    background:var(--cream);
+    border:1px solid var(--rose);
+    padding:30px 25px;
+    text-align:center;
+    box-shadow:5px 6px 0 #71384E15;
+}
+
+.reminder:nth-child(even) {
+    background:var(--matcha);
+    border-color:#B8CBA4;
+    transform:rotate(2deg);
+}
+
+.reminder:nth-child(odd) {
+    transform:rotate(-2deg);
+}
+
+.reminder-heart {
+    color:var(--berry);
+    font-size:32px;
+}
+
+.reminder p {
+    font-size:21px;
+    font-style:italic;
+    line-height:1.7;
+    margin:15px 0 0;
+}
+
+.reminder:last-child {
+    grid-column:2 / 3;
+}
+
+/* SECTION 7: IN EVERY UNIVERSE */
+
+.universe-section {
+    position:relative;
+    overflow:hidden;
+    background:
+        radial-gradient(
+            ellipse at top,
+            #65445F 0%,
+            #352438 65%,
+            #241A2C 100%
+        );
+    color:var(--pink);
+}
+
+.universe-section .inner {
+    position:relative;
+    z-index:2;
+}
+
+.universe-section .heading h2 {
+    color:var(--pink);
+}
+
+.star-field {
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.star {
+    position:absolute;
+    color:#FCE4EC;
+    animation:twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0%,100% {
+        opacity:.25;
+    }
+    50% {
+        opacity:1;
+    }
+}
+
+.constellation {
+    max-width:340px;
+    margin:0 auto 35px;
+}
+
+.constellation svg {
+    width:100%;
+    height:auto;
+}
+
+.universe-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.universe-card {
+    padding:15px;
+    background:#FFF9F510;
+    border:1px solid #F6B9CF60;
+    box-shadow:0 0 25px #F6B9CF0A;
+}
+
+.universe-card .image-space {
+    aspect-ratio:16 / 10;
+    background:#65445F;
+}
+
+.universe-card .placeholder {
+    color:var(--pink);
+}
+
+.universe-copy {
+    padding:10px 15px 15px;
+}
+
+.universe-copy h3 {
+    font-size:28px;
+    font-style:italic;
+    font-weight:normal;
+    color:var(--pink);
+    margin:15px 0;
+}
+
+.universe-copy p {
+    font-size:16px;
+    line-height:1.9;
+}
+
+.universe-extra {
+    margin-top:30px;
+    padding:25px;
+    border:1px solid #F6B9CF50;
+    background:#FFF9F508;
+}
+
+.universe-extra h3 {
+    font-weight:normal;
+    font-style:italic;
+}
+
+.universe-extra .blank-lines {
+    background-image:repeating-linear-gradient(
+        transparent 0px,
+        transparent 29px,
+        #F6B9CF35 29px,
+        #F6B9CF35 30px
+    );
+}
+
+.universe-closing {
+    text-align:center;
+    font-size:25px;
+    font-style:italic;
+    line-height:1.8;
+    margin:45px 0 0;
+}
+
+/* SECTION 8: LOVE NOTE JAR */
+
+.jar-layout {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
+    max-width:850px;
+    margin:auto;
+}
+
+.jar-area {
+    text-align:center;
+}
+
+.jar-button {
+    border:0;
+    background:transparent;
+    padding:10px;
+    width:100%;
+    max-width:330px;
+    transition:transform .3s;
+}
+
+.jar-button:hover {
+    transform:rotate(-4deg) scale(1.03);
+}
+
+.jar-button svg {
+    display:block;
+    width:100%;
+    height:auto;
+    overflow:visible;
+}
+
+.jar-shake {
+    animation:shake-jar .5s ease;
+}
+
+@keyframes shake-jar {
+    0%,100% {
+        transform:rotate(0);
+    }
+    25% {
+        transform:rotate(-7deg);
+    }
+    75% {
+        transform:rotate(7deg);
+    }
+}
+
+.jar-hint {
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.picked-note {
+    position:relative;
+    background:var(--cream);
+    padding:40px 30px;
+    border:1px solid var(--rose);
+    box-shadow:7px 8px 0 #B8CBA4;
+    transform:rotate(2deg);
+    min-height:230px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.picked-note-heart {
+    font-size:30px;
+    color:var(--rose);
+}
+
+.picked-note p {
+    font-size:25px;
+    font-style:italic;
+    color:var(--dark);
+    line-height:1.7;
+}
+
+.note-animation {
+    animation:note-appear .4s ease;
+}
+
+@keyframes note-appear {
+    from {
+        opacity:0;
+        transform:translateY(15px) rotate(-4deg);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0) rotate(2deg);
+    }
+}
+
+.pick-button {
+    display:block;
+    margin:25px auto 0;
+    padding:14px 25px;
+    border:1px solid var(--dark);
+    background:var(--dark);
+    color:var(--cream);
+    font-size:12px;
+    letter-spacing:2px;
+    transition:.2s;
+}
+
+.pick-button:hover {
+    background:var(--berry);
+}
+
+/* SECTION 9: THINGS I DON'T SAY ENOUGH */
+
+.final-letter {
+    position:relative;
+    max-width:760px;
+    margin:20px auto;
+    background:var(--cream);
+    border:1px solid #DABBC7;
+    padding:45px;
+    box-shadow:8px 10px 0 #B9507815;
+}
+
+.final-letter h3 {
+    font-size:27px;
+    font-style:italic;
+    font-weight:normal;
+    color:var(--dark);
+    margin:30px 0 12px;
+}
+
+.final-letter p {
+    font-size:17px;
+    line-height:2;
+}
+
+.final-letter h3:first-child {
+    margin-top:0;
+}
+
+.letter-divider {
+    text-align:center;
+    color:var(--rose);
+    letter-spacing:10px;
+    margin:25px 0;
+}
+
+.final-message {
+    text-align:center;
+    margin:50px auto 20px;
+}
+
+.final-message h3 {
+    font-size:clamp(30px,5vw,48px);
+    font-weight:normal;
+    font-style:italic;
+    color:var(--dark);
+    line-height:1.5;
+    margin:15px 0;
+}
+
+.final-message p {
+    font-size:17px;
+    font-style:italic;
+}
+
+.next-page {
+    display:inline-block;
+    border:1px solid var(--berry);
+    padding:13px 22px;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-top:20px;
+    transition:.2s;
+}
+
+.next-page:hover {
+    background:var(--matcha);
+}
+
+/* FLOATING HEARTS */
+
+.floating-heart {
+    position:fixed;
+    pointer-events:none;
+    color:var(--berry);
+    font-size:25px;
+    z-index:100;
+    animation:float-heart 1.2s ease-out forwards;
+}
+
+@keyframes float-heart {
+    from {
+        opacity:1;
+        transform:translateY(0);
+    }
+    to {
+        opacity:0;
+        transform:translateY(-100px) scale(1.5);
+    }
+}
+
+/* ORIGINAL FOOTER */
+
+footer {
+    text-align:center;
+    background:var(--pink);
+    border-top:1px solid var(--rose);
+    padding:28px 20px;
+}
+
+.footer-title {
+    font-family:Georgia,serif;
+    font-style:italic;
+    font-weight:normal;
+    font-size:27px;
+    margin:0 0 10px;
+}
+
+footer p {
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin:6px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:900px) {
+
+    .moodboard {
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .envelope-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reminders-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reminder:last-child {
+        grid-column:1 / -1;
+        max-width:500px;
+        width:100%;
+        justify-self:center;
+    }
+
+}
+
+@media(max-width:800px) {
+
+    .banner-heart,
+    .banner-star {
+        font-size:35px;
+    }
+
+    .banner-heart {
+        left:1%;
+    }
+
+    .banner-star {
+        right:1%;
+    }
+
+    .eyes-layout,
+    .love-language-layout {
+        grid-template-columns:1fr;
+    }
+
+    .eyes-photo {
+        max-width:350px;
+        width:100%;
+        margin:0 auto 15px;
+    }
+
+    .language-photos {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .lessons-grid,
+    .universe-grid,
+    .jar-layout {
+        grid-template-columns:1fr;
+    }
+
+    .moodboard {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .envelope-grid {
+        gap:25px 15px;
+    }
+
+    .envelope-title {
+        font-size:18px;
+    }
+
+    .letter-reveal {
+        padding:15px;
+        font-size:14px;
+    }
+
+    .reminder {
+        min-height:180px;
+        padding:20px;
+    }
+
+    .reminder p {
+        font-size:18px;
+    }
+
+    .final-letter {
+        padding:30px 22px;
+    }
+
+    .jar-button {
+        max-width:250px;
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .top-strip {
+        font-size:8px;
+        letter-spacing:1px;
+    }
+
+    .banner h1 {
+        letter-spacing:-1px;
+    }
+
+    .title-paper {
+        padding:22px 10px;
+    }
+
+    .banner-subtitle {
+        font-size:15px;
+    }
+
+    .section {
+        padding:45px 18px;
+    }
+
+    .wax-seal {
+        width:32px;
+        height:32px;
+        font-size:18px;
+    }
+
+    .language-card {
+        grid-template-columns:30px 1fr;
+        padding:18px;
+    }
+
+    .language-icon {
+        font-size:24px;
+    }
+
+    .reminders-grid {
+        grid-template-columns:1fr;
+    }
+
+    .reminder:last-child {
+        grid-column:auto;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *, *::before, *::after {
+        animation:none !important;
+        transition:none !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ORIGINAL HEADER -->
+
+<div class="top-strip">
+
+    <span>Vol. 01 — The Christmas Edition</span>
+
+    <span>December 2026 ♡</span>
+
+</div>
+
+<header class="banner">
+
+    <span class="banner-heart">♡</span>
+
+    <span class="banner-star">✧</span>
+
+    <div class="title-paper">
+
+        <h1>Liv, Laugh, Love</h1>
+
+        <p class="banner-subtitle">
+            A collection of all things Liv.
+        </p>
+
+    </div>
+
+    <p class="banner-note">
+        Special edition — one of one ♡
+    </p>
+
+</header>
+
+<!-- ORIGINAL NAVIGATION -->
+
+<nav>
+
+    <a href="index.html">Home</a>
+
+    <a href="encyclopedia.html">The Encyclopedia</a>
+
+    <a href="memories.html">Memories</a>
+
+    <a href="times.html">The Liv Times</a>
+
+    <a class="active" href="reasons.html">
+        Reasons to Love Liv
+    </a>
+
+    <a href="soundtrack.html">Soundtrack</a>
+
+    <a href="letter.html">A Letter</a>
+
+</nav>
+
+<!-- PAGE INTRODUCTION -->
+
+<div class="page-intro">
+
+    <span class="chapter">
+        CHAPTER 04 — WITH LOVE
+    </span>
+
+    <h2>A Million Little Reasons</h2>
+
+    <p>And even a million wouldn't be enough.</p>
+
+    <div class="intro-hearts">
+        ♡ ✧ ♡
+    </div>
+
+</div>
+
+<!-- SECTION 1: OPEN WHEN -->
+
+<section class="section gingham">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>01 — LITTLE LETTERS</small>
+
+        <h2>Open When...</h2>
+
+        <p>
+            For the days I can't physically
+            be there with you.
+        </p>
+
+    </div>
+
+    <div class="envelope-grid" id="envelope-grid">
+
+        <!-- ENVELOPES GENERATED BELOW -->
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 2: THROUGH MY EYES -->
+
+<section class="section cream">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>02 — THE WAY I SEE YOU</small>
+
+        <h2>Through My Eyes</h2>
+
+        <p>
+            If only you could see yourself
+            the way I see you.
+        </p>
+
+    </div>
+
+    <div class="eyes-layout">
+
+        <div class="polaroid eyes-photo tape">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    My favourite picture of Liv ♡
+                </span>
+
+                <img src="images/baddie.jpeg"
+                     alt="My favourite picture of Olivia"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <p>baddieeee</p>
+
+        </div>
+
+        <div class="eyes-notes">
+
+            <div class="eye-note">
+
+                <span class="note-heart">♡</span>
+
+                <h3>Your Heart</h3>
+
+                <p>
+
+                    You have such a genuine heart,
+                    and I don't think a lot of people
+                    are like that anymore.
+
+                    It's one of the most beautiful
+                    things about you.
+
+                </p>
+
+            </div>
+
+            <div class="eye-note">
+
+                <span class="note-heart">♡</span>
+
+                <h3>Your Beauty</h3>
+
+                <p>
+
+                    You're genuinely sooooo pretty,
+                    and I'm not just saying that because
+                    you're my best friend but bc its true!
+
+        
+
+                    I wish you could see what I see :)
+
+                </p>
+
+            </div>
+
+            <div class="eye-note">
+
+                <span class="note-heart">♡</span>
+
+                <h3>Life With You</h3>
+
+                <p>
+
+                    Everything is funny when I'm with you.
+                    I always feel like I have someone
+                    on my side, and life just feels
+                    a little more magical and colourful.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 3: THINGS I'VE LEARNED -->
+
+<section class="section green">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>03 — THE LIV EFFECT</small>
+
+        <h2>Things I've Learned From You</h2>
+
+        <p>
+            Little ways you've changed my life
+            without even realising it.
+        </p>
+
+    </div>
+
+    <div class="lessons-grid">
+
+        <article class="lesson tape">
+
+            <span class="lesson-number">LESSON 01</span>
+
+            <span class="lesson-decoration">♡</span>
+
+            <h3>To Feel Like a Baddie.</h3>
+
+            <p>
+
+                You make me feel confident, you make me laugh 
+                and you make me an all around better person.
+
+            </p>
+
+        </article>
+
+        <article class="lesson tape">
+
+            <span class="lesson-number">LESSON 02</span>
+
+            <span class="lesson-decoration">✧</span>
+
+            <h3>To Enjoy Life a Little More.</h3>
+
+            <p>
+
+                You've genuinely made me
+                a happier person.
+
+            </p>
+
+        </article>
+
+        <article class="lesson tape">
+
+            <span class="lesson-number">LESSON 03</span>
+
+            <span class="lesson-decoration">♡</span>
+
+            <h3>To Just Do It.</h3>
+
+            <p>
+
+                I love how you don't overthink everything.
+                You just do things and see where life
+                takes you.
+
+            </p>
+
+        </article>
+
+        <article class="lesson tape">
+
+            <span class="lesson-number">LESSON 04</span>
+
+            <span class="lesson-decoration">✧</span>
+
+            <h3>To Find the Fun in Things.</h3>
+
+            <p>
+
+                Because of you, I try to be more positive
+                and find the little things that make
+                life fun.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 4: IF LIV WERE -->
+
+<section class="section cream">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>04 — THE OLIVIA MOODBOARD</small>
+
+        <h2>If Liv Were...</h2>
+
+        <p>
+            If I could turn you into a collection
+            of little things.
+        </p>
+
+    </div>
+
+    <div class="moodboard">
+
+        <!-- COLOUR -->
+
+        <div class="mood-card">
+
+            <div class="sunset-colour"></div>
+
+            <span class="mood-category">A Colour</span>
+
+            <span class="mood-answer">
+                Sunset Ombré
+            </span>
+
+        </div>
+
+        <!-- FLOWER -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Camellia ♡
+                </span>
+
+                <img src="images/flower.jpg"
+                     alt="Camellia Look Again flower"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Flower</span>
+
+            <span class="mood-answer">
+                Camellia 'Look Again'
+            </span>
+
+        </div>
+
+        <!-- SEASON -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Summer &amp; fall ♡
+                </span>
+
+                <img src="images/season.jpg"
+                     alt="Summer turning into fall"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Season</span>
+
+            <span class="mood-answer">
+                Summer Turning Into Fall
+            </span>
+
+        </div>
+
+        <!-- SONG -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Her songs ♡
+                </span>
+
+                <img src="images/music1.jpg"
+                     alt="Music that reminds me of Liv"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Song</span>
+
+            <span class="mood-answer">
+                You Get What You Give / Julia
+            </span>
+
+        </div>
+
+        <!-- CITY -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Manhattan ♡
+                </span>
+
+                <img src="images/man.jpg"
+                     alt="Manhattan New York"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A City</span>
+
+            <span class="mood-answer">
+                Manhattan
+            </span>
+
+        </div>
+
+        <!-- CHARACTER -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Her character ♡
+                </span>
+
+                <img src="images/cher.jpg"
+                     alt="A character who reminds me of Liv"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Character</span>
+
+            <span class="mood-answer">
+                  Cher
+
+                
+
+            </span>
+
+        </div>
+
+        <!-- SCENT -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Vanilla ♡
+                </span>
+
+                <img src="images/vanilla.jpg"
+                     alt="Vanilla"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Scent</span>
+
+            <span class="mood-answer">
+                Vanilla
+            </span>
+
+        </div>
+
+        <!-- TIME -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Morning sunshine ♡
+                </span>
+
+                <img src="images/morning.jpg"
+                     alt="Late morning sunshine"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">
+                A Time of Day
+            </span>
+
+            <span class="mood-answer">
+                10:30 AM
+            </span>
+
+        </div>
+
+        <!-- FEELING -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Laughter ♡
+                </span>
+
+                <img src="images/feeling.jpg"
+                     alt="Uncontrollable laughter"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">A Feeling</span>
+
+            <span class="mood-answer">
+                Uncontrollable Laughter
+            </span>
+
+        </div>
+
+        <!-- ANIMAL -->
+
+        <div class="mood-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    A little deer ♡
+                </span>
+
+                <img src="images/deer.jpg"
+                     alt="A deer"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <span class="mood-category">An Animal</span>
+
+            <span class="mood-answer">
+                A Deer
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 5: FRIENDSHIP LOVE LANGUAGE -->
+
+<section class="section pink">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>05 — THE LITTLE THINGS</small>
+
+        <h2>The Friendship Love Language</h2>
+
+        <p>Love is in the little things.</p>
+
+    </div>
+
+    <div class="love-language-layout">
+
+        <div class="language-list">
+
+            <article class="language-card">
+
+                <span class="language-icon">♡</span>
+
+                <div>
+
+                    <h3>Taking an Interest</h3>
+
+                    <p>
+
+                        You knew how much making my first
+                        website meant to me.
+
+                        You always asked me about it
+                        and replied to my stories about it,
+                        even if coding was probably the
+                        most boring thing ever to you.
+
+                        I noticed that.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="language-card">
+
+                <span class="language-icon">✧</span>
+
+                <div>
+
+                    <h3>Actually Listening</h3>
+
+                    <p>
+
+                        You let me talk about whatever's
+                        bothering me and somehow always
+                        have the right thing to say.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="language-card">
+
+                <span class="language-icon">♡</span>
+
+                <div>
+
+                    <h3>The Little Acts of Generosity</h3>
+
+                    <p>
+
+                        Paying for my stuff when I'm broke,
+                        sharing your drinks with me and
+                        all the little things you do without
+                        me even having to ask.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="language-card">
+
+                <span class="language-icon">✧</span>
+
+                <div>
+
+                    <h3>Making Me Feel Included</h3>
+
+                    <p>
+
+                        Putting me in your TikTok dumps
+                        and making me feel like I'm an
+                        important part of your life.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="language-card">
+
+                <span class="language-icon">♡</span>
+
+                <div>
+
+                    <h3>Words of Affirmation</h3>
+
+                    <p>
+
+                        Especially when we're drunk
+                        and suddenly need to tell each
+                        other how much we love each other.
+
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="language-photos">
+
+            <div class="polaroid tape">
+
+                <div class="image-space">
+
+                    <span class="placeholder">
+                        A little moment together ♡
+                    </span>
+
+                    <img src="images/love1.jpg"
+                         alt="Sophie and Liv together"
+                         onerror="this.style.display='none'">
+
+                </div>
+
+                <p>My girl ♡</p>
+
+            </div>
+
+            <div class="polaroid tape">
+
+                <div class="image-space">
+
+                    <span class="placeholder">
+                        Our friendship ♡
+                    </span>
+
+                    <img src="images/love2.jpg"
+                         alt="A friendship memory"
+                         onerror="this.style.display='none'">
+
+                </div>
+
+                <p>It's always the little things.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 6: THINGS I HOPE YOU NEVER FORGET -->
+
+<section class="section gingham">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>06 — A LITTLE REMINDER</small>
+
+        <h2>Things I Hope You Never Forget</h2>
+
+    </div>
+
+    <div class="reminders-grid">
+
+        <div class="reminder tape">
+
+            <span class="reminder-heart">♡</span>
+
+            <p>
+
+                Never settle for a guy who doesn't
+                worship the ground you walk on.
+
+            </p>
+
+        </div>
+
+        <div class="reminder tape">
+
+            <span class="reminder-heart">♡</span>
+
+            <p>
+
+                You're capable of so much more
+                than you give yourself credit for.
+
+            </p>
+
+        </div>
+
+        <div class="reminder tape">
+
+            <span class="reminder-heart">♡</span>
+
+            <p>
+
+                Never forget your worth or how
+                much you have to offer.
+
+            </p>
+
+        </div>
+
+        <div class="reminder tape">
+
+            <span class="reminder-heart">♡</span>
+
+            <p>
+
+                Just because life isn't going the
+                way you imagined doesn't mean it
+                won't turn out even better.
+
+            </p>
+
+        </div>
+
+        <div class="reminder tape">
+
+            <span class="reminder-heart">♡</span>
+
+            <p>
+
+                You don't need to have everything
+                figured out right now.
+
+                There is so much life left to live.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 7: IN EVERY UNIVERSE -->
+
+<section class="section universe-section">
+
+<div class="star-field"
+     id="star-field"
+     aria-hidden="true">
+</div>
+
+<div class="inner">
+
+    <div class="heading">
+
+        <small>07 — WRITTEN IN THE STARS</small>
+
+        <h2>In Every Universe</h2>
+
+        <p>
+            I think we'd find each other
+            in every lifetime.
+        </p>
+
+    </div>
+
+    <!-- FRIENDSHIP CONSTELLATION -->
+
+    <div class="constellation">
+
+        <svg viewBox="0 0 340 230"
+             xmlns="http://www.w3.org/2000/svg"
+             aria-label="Sophie and Liv heart constellation">
+
+            <g fill="#FCE4EC">
+
+                <text x="15" y="35" font-size="17">✧</text>
+                <text x="280" y="30" font-size="14">✧</text>
+                <text x="310" y="150" font-size="18">✧</text>
+                <text x="35" y="175" font-size="12">✧</text>
+                <text x="150" y="15" font-size="10">✧</text>
+                <text x="220" y="215" font-size="12">✧</text>
+
+            </g>
+
+            <path d="M170 75
+                     L130 38
+                     L83 48
+                     L65 95
+                     L95 140
+                     L170 195
+                     L245 140
+                     L275 95
+                     L257 48
+                     L210 38
+                     Z"
+                  fill="none"
+                  stroke="#F6B9CF"
+                  stroke-width="1.5"
+                  stroke-dasharray="4 6"/>
+
+            <g fill="#FFF9F5">
+
+                <circle cx="170" cy="75" r="4"/>
+                <circle cx="130" cy="38" r="4"/>
+                <circle cx="83" cy="48" r="4"/>
+                <circle cx="65" cy="95" r="4"/>
+                <circle cx="95" cy="140" r="4"/>
+                <circle cx="170" cy="195" r="4"/>
+                <circle cx="245" cy="140" r="4"/>
+                <circle cx="275" cy="95" r="4"/>
+                <circle cx="257" cy="48" r="4"/>
+                <circle cx="210" cy="38" r="4"/>
+
+            </g>
+
+            <text x="170"
+                  y="125"
+                  text-anchor="middle"
+                  fill="#FCE4EC"
+                  font-family="Georgia"
+                  font-style="italic"
+                  font-size="30">
+
+                S + L
+
+            </text>
+
+            <text x="170"
+                  y="150"
+                  text-anchor="middle"
+                  fill="#F6B9CF"
+                  font-family="Georgia"
+                  font-size="12"
+                  letter-spacing="3">
+
+                ALWAYS
+
+            </text>
+
+        </svg>
+
+    </div>
+
+    <div class="universe-grid">
+
+        <!-- STAR WARS -->
+
+        <article class="universe-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    A galaxy far, far away ✧
+                </span>
+
+                <img src="images/starwars.jpg"
+                     alt="Star Wars universe"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <div class="universe-copy">
+
+                <h3>The Star Wars Universe</h3>
+
+                <p>
+
+                    Somewhere in a galaxy far,
+                    far away, we'd still find
+                    something to yap about.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- BACK TO THE FUTURE -->
+
+        <article class="universe-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Back to the Future ✧
+                </span>
+
+                <img src="images/bttf.jpg"
+                     alt="Back to the Future universe"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <div class="universe-copy">
+
+                <h3>The Back to the Future Universe</h3>
+
+                <p>
+
+                    Imagine the amount of questionable
+                    decisions we'd make with a time machine.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- SEX AND THE CITY -->
+
+        <article class="universe-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Our Manhattan era ✧
+                </span>
+
+                <img src="images/satc.jpg"
+                     alt="Sex and the City universe"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <div class="universe-copy">
+
+                <h3>The Sex and the City Universe</h3>
+
+                <p>
+
+                    Living in Manhattan, getting drinks
+                    and debriefing about our love lives.
+
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- WHEN WE ARE OLD -->
+
+        <article class="universe-card">
+
+            <div class="image-space">
+
+                <span class="placeholder">
+                    Sophie &amp; Liv in 2080 ✧
+                </span>
+
+                <img src="images/old.jpg"
+                     alt="Best friends growing old together"
+                     onerror="this.style.display='none'">
+
+            </div>
+
+            <div class="universe-copy">
+
+                <h3>When We're Old</h3>
+
+                <p>
+
+                    Still sharing a cig, drinking wine
+                    and debriefing about absolutely
+                    everything.
+
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <div class="universe-extra">
+
+        <h3>Somewhere in Another Lifetime...</h3>
+
+        <div class="blank-lines">
+
+            <!-- ADD MORE ALTERNATE UNIVERSES HERE -->
+
+        </div>
+
+    </div>
+
+    <p class="universe-closing">
+
+        Different lifetimes, same friendship.
+
+        <br>♡
+
+    </p>
+
+</div>
+</section>
+
+<!-- SECTION 8: PICK A LITTLE LOVE NOTE -->
+
+<section class="section green">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>08 — A JAR FULL OF LOVE</small>
+
+        <h2>Pick a Little Love Note</h2>
+
+        <p>For whenever you need a little ego boost.</p>
+
+    </div>
+
+    <div class="jar-layout">
+
+        <div class="jar-area">
+
+            <button class="jar-button"
+                    id="jar-button"
+                    onclick="pickLoveNote(event)"
+                    aria-label="Pick a random love note">
+
+                <svg viewBox="0 0 260 310"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <!-- JAR SHADOW -->
+
+                    <ellipse cx="130"
+                             cy="290"
+                             rx="100"
+                             ry="12"
+                             fill="#52674420"/>
+
+                    <!-- GLASS JAR -->
+
+                    <path d="M75 55
+                             V75
+                             Q25 90 25 135
+                             V250
+                             Q25 280 55 280
+                             H205
+                             Q235 280 235 250
+                             V135
+                             Q235 90 185 75
+                             V55 Z"
+                          fill="#FCE4EC"
+                          fill-opacity=".7"
+                          stroke="#B95078"
+                          stroke-width="2"/>
+
+                    <!-- FOLDED LOVE NOTES -->
+
+                    <g transform="translate(48 115) rotate(-18)">
+
+                        <rect width="65" height="37"
+                              rx="3"
+                              fill="#F6B9CF"
+                              stroke="#B9507860"/>
+
+                        <text x="32" y="25"
+                              text-anchor="middle"
+                              font-size="22"
+                              fill="#913C60">♡</text>
+
+                    </g>
+
+                    <g transform="translate(120 100) rotate(20)">
+
+                        <rect width="65" height="38"
+                              rx="3"
+                              fill="#DCE8C8"
+                              stroke="#A7BE91"/>
+
+                        <text x="32" y="25"
+                              text-anchor="middle"
+                              font-size="22"
+                              fill="#913C60">♡</text>
+
+                    </g>
+
+                    <g transform="translate(175 132) rotate(-12)">
+
+                        <rect width="45" height="30"
+                              rx="3"
+                              fill="#F6B9CF"
+                              stroke="#B9507860"/>
+
+                    </g>
+
+                    <g transform="translate(35 165) rotate(15)">
+
+                        <rect width="65" height="40"
+                              rx="3"
+                              fill="#DCE8C8"
+                              stroke="#A7BE91"/>
+
+                        <text x="32" y="25"
+                              text-anchor="middle"
+                              font-size="20"
+                              fill="#913C60">♡</text>
+
+                    </g>
+
+                    <g transform="translate(110 145) rotate(-8)">
+
+                        <rect width="75" height="40"
+                              rx="3"
+                              fill="#F6B9CF"
+                              stroke="#B9507860"/>
+
+                    </g>
+
+                    <g transform="translate(55 220) rotate(-12)">
+
+                        <rect width="65" height="40"
+                              rx="3"
+                              fill="#F6B9CF"
+                              stroke="#B9507860"/>
+
+                        <text x="32" y="25"
+                              text-anchor="middle"
+                              font-size="20"
+                              fill="#913C60">♡</text>
+
+                    </g>
+
+                    <g transform="translate(140 225) rotate(15)">
+
+                        <rect width="65" height="35"
+                              rx="3"
+                              fill="#DCE8C8"
+                              stroke="#A7BE91"/>
+
+                        <text x="32" y="23"
+                              text-anchor="middle"
+                              font-size="20"
+                              fill="#913C60">♡</text>
+
+                    </g>
+
+                    <!-- JAR LABEL -->
+
+                    <rect x="42" y="170"
+                          width="176" height="67"
+                          rx="3"
+                          fill="#FFF9F5"
+                          stroke="#B95078"/>
+
+                    <rect x="47" y="175"
+                          width="166" height="57"
+                          rx="2"
+                          fill="none"
+                          stroke="#E88EAE"/>
+
+                    <text x="130"
+                          y="199"
+                          text-anchor="middle"
+                          font-family="Georgia"
+                          font-size="24"
+                          font-style="italic"
+                          fill="#913C60">
+
+                        For Liv ♡
+
+                    </text>
+
+                    <text x="130"
+                          y="218"
+                          text-anchor="middle"
+                          font-family="Georgia"
+                          font-size="10"
+                          letter-spacing="2"
+                          fill="#71384E">
+
+                        WITH LOVE, SOPHIE
+
+                    </text>
+
+                    <!-- GLASS REFLECTION -->
+
+                    <path d="M39 125 V155"
+                          stroke="white"
+                          stroke-width="6"
+                          stroke-linecap="round"
+                          opacity=".8"/>
+
+                    <!-- LID -->
+
+                    <rect x="65" y="25"
+                          width="130" height="35"
+                          rx="5"
+                          fill="#D8BF9D"
+                          stroke="#B79A76"
+                          stroke-width="2"/>
+
+                    <g stroke="#B79A76">
+
+                        <path d="M75 29 V55"/>
+                        <path d="M85 29 V55"/>
+                        <path d="M95 29 V55"/>
+                        <path d="M105 29 V55"/>
+                        <path d="M115 29 V55"/>
+                        <path d="M125 29 V55"/>
+                        <path d="M135 29 V55"/>
+                        <path d="M145 29 V55"/>
+                        <path d="M155 29 V55"/>
+                        <path d="M165 29 V55"/>
+                        <path d="M175 29 V55"/>
+                        <path d="M185 29 V55"/>
+
+                    </g>
+
+                    <!-- PINK RIBBON -->
+
+                    <path d="M130 65
+                             Q75 25 80 70
+                             Q85 90 130 65
+                             Q185 25 180 70
+                             Q175 90 130 65"
+                          fill="#F6B9CF"
+                          stroke="#B95078"/>
+
+                    <path d="M130 65 L105 105 L125 95
+                             L135 75 L150 105 L160 95
+                             L135 65"
+                          fill="#E88EAE"
+                          stroke="#B95078"/>
+
+                    <circle cx="130" cy="65"
+                            r="9"
+                            fill="#B95078"/>
+
+                </svg>
+
+            </button>
+
+            <p class="jar-hint">
+                Click the jar to pick a note
+            </p>
+
+        </div>
+
+        <div>
+
+            <div class="picked-note tape"
+                 id="picked-note"
+                 aria-live="polite">
+
+                <span class="picked-note-heart">♡</span>
+
+                <p id="note-text">
+
+                    Reach into the jar and
+                    pick a little love note.
+
+                </p>
+
+                <span class="signature">
+                    Love, Sophie ♡
+                </span>
+
+            </div>
+
+            <button class="pick-button"
+                    onclick="pickLoveNote(event)">
+
+                PICK A LOVE NOTE ♡
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SECTION 9: THINGS I DON'T SAY ENOUGH -->
+
+<section class="section pink">
+<div class="inner">
+
+    <div class="heading">
+
+        <small>09 — FROM ME TO YOU</small>
+
+        <h2>Things I Don't Say Enough</h2>
+
+        <p>
+
+            Some things deserve to be said
+            a little more often.
+
+        </p>
+
+    </div>
+
+    <div class="final-letter tape">
+
+        <h3>Thank You for the Little Things.</h3>
+
+        <p>
+
+            Even something as simple as driving
+            me everywhere.
+
+            I don't think I tell you enough how much
+            I appreciate all the things you do for me.
+
+        </p>
+
+        <div class="letter-divider">
+            ♡
+        </div>
+
+        <h3>Thank You for Letting Me Be Me.</h3>
+
+        <p>
+
+            I never feel like I have to be a different
+            version of myself around you.
+
+            I can just be me, and that's the person
+            you want to be friends with.
+
+        </p>
+
+        <div class="letter-divider">
+            ♡
+        </div>
+
+        <h3>You Are So Lovable.</h3>
+
+        <p>
+
+            I don't know if I tell you that enough,
+            but you really are.
+
+        </p>
+
+        <!-- ADD ANY ADDITIONAL PERSONAL MESSAGE HERE -->
+
+        <div class="blank-lines"></div>
+
+        <p class="signature">
+
+            With all my love,
+
+            <br>Sophie ♡
+
+        </p>
+
+    </div>
+
+    <div class="final-message">
+
+        <span style="font-size:35px;color:var(--berry);">
+            ♡
+        </span>
+
+        <h3>
+            You're such an easy person to love.
+        </h3>
+
+        <a class="next-page" href="soundtrack.html">
+
+            NEXT CHAPTER — THE SOUNDTRACK
+
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ORIGINAL FOOTER -->
+
+<footer>
+
+    <h2 class="footer-title">
+        Liv, Laugh, Love
+    </h2>
+
+    <p>Made with love by Sophie</p>
+
+    <p>Christmas 2026 ♡</p>
+
+</footer>
+
+<script>
+
+/* OPEN WHEN LETTERS */
+
+const letters = [
+
+    {
+        title:"You're having a bad day",
+        message:"If you're having a bad day, just remember that you have a crazy face card and life will be okay because you're hot as fuck."
+    },
+
+    {
+        title:"You're feeling lonely",
+        message:"Even if you feel physically alone, you have so many people who love and care about you. You'll never truly be alone because I'll always be here."
+    },
+
+    {
+        title:"A guy has upset you",
+        message:"He's literally just a guy. You're everything he is on his best day and a thousand times more on your average day. And chances are you outmog him anyway."
+    },
+
+    {
+        title:"You're doubting yourself",
+        message:"I hate the saying everything happens for a reason, but I feel like its somehow always been true. I know life will enentually work out for you becuase youv'e always gotten through hard things and I know you will again"
+    },
+
+    {
+        title:"You're missing me",
+        message:"I MISS YOUUUUU. And I'll probably be seeing you soon!!"
+    },
+
+    {
+        title:"You're stressed about the future",
+        message:"If you're stressed, I'm stressed. We'll figure it out together."
+    }
+
+];
+
+const envelopeGrid =
+    document.getElementById("envelope-grid");
+
+letters.forEach(function(letter,index) {
+
+    const item = document.createElement("div");
+
+    item.className = "envelope-item";
+
+    item.innerHTML = `
+
+        <button class="envelope-button"
+                aria-expanded="false"
+                aria-controls="letter-${index}"
+                onclick="toggleLetter(${index},this,event)">
+
+            <div class="envelope">
+
+                <div class="envelope-bottom"></div>
+
+                <div class="envelope-flap"></div>
+
+                <span class="wax-seal">♡</span>
+
+            </div>
+
+            <span class="envelope-title">
+
+                Open when ${letter.title.toLowerCase()}.
+
+            </span>
+
+            <span class="envelope-hint">
+
+                Click to open
+
+            </span>
+
+        </button>
+
+        <div class="letter-reveal"
+             id="letter-${index}"
+             hidden>
+
+            ${
+                letter.message
+                ? `<p>${letter.message}</p>`
+                : `<div class="blank-lines"></div>`
+            }
+
+            <p class="signature">
+
+                Love, Sophie ♡
+
+            </p>
+
+        </div>
+
+    `;
+
+    envelopeGrid.appendChild(item);
+
+});
+
+function toggleLetter(index,button,event) {
+
+    const letter =
+        document.getElementById("letter-" + index);
+
+    const isOpen =
+        button.getAttribute("aria-expanded") === "true";
+
+    button.setAttribute(
+        "aria-expanded",
+        String(!isOpen)
+    );
+
+    letter.hidden = isOpen;
+
+    const hint =
+        button.querySelector(".envelope-hint");
+
+    hint.textContent =
+        isOpen ? "Click to open" : "Click to close";
+
+    if(!isOpen) {
+
+        createHearts(event,button);
+
+    }
+
+}
+
+/* ANIMATED STAR FIELD */
+
+const starField =
+    document.getElementById("star-field");
+
+for(let i = 0; i < 90; i++) {
+
+    const star = document.createElement("span");
+
+    star.className = "star";
+
+    star.textContent = i % 4 === 0 ? "✧" : "·";
+
+    star.style.left =
+        Math.random() * 100 + "%";
+
+    star.style.top =
+        Math.random() * 100 + "%";
+
+    star.style.fontSize =
+        8 + Math.random() * 15 + "px";
+
+    star.style.animationDelay =
+        Math.random() * 4 + "s";
+
+    star.style.animationDuration =
+        2 + Math.random() * 4 + "s";
+
+    starField.appendChild(star);
+
+}
+
+/* RANDOM LOVE NOTE JAR */
+
+const loveNotes = [
+
+    "Your nose is literally perfect.",
+
+    "Your brows. That's it. That's the note.",
+
+    "BODY TEA.",
+
+    "I love when you're driving and start talking to yourself.",
+
+    "The effort you make for the people you love never goes unnoticed.",
+
+    "You're so much more appreciated than you realise.",
+
+    "Your face card is actually insane.",
+
+    "You make me feel like the funniest person alive.",
+
+    "You're genuinely such a good friend.",
+
+    "You make ordinary days so much more fun."
+
+    // ADD MORE LOVE NOTES HERE
+
+];
+
+let remainingNotes = [];
+
+let lastNote = -1;
+
+function pickLoveNote(event) {
+
+    if(remainingNotes.length === 0) {
+
+        remainingNotes = loveNotes.map(
+            function(note,index) {
+                return index;
+            }
+        );
+
+    }
+
+    let position = Math.floor(
+        Math.random() * remainingNotes.length
+    );
+
+    if(
+        remainingNotes.length > 1 &&
+        remainingNotes[position] === lastNote
+    ) {
+
+        position =
+            (position + 1) % remainingNotes.length;
+
+    }
+
+    const index =
+        remainingNotes.splice(position,1)[0];
+
+    lastNote = index;
+
+    document.getElementById("note-text")
+        .textContent = loveNotes[index];
+
+    const note =
+        document.getElementById("picked-note");
+
+    const jar =
+        document.getElementById("jar-button");
+
+    note.classList.remove("note-animation");
+
+    jar.classList.remove("jar-shake");
+
+    void note.offsetWidth;
+
+    void jar.offsetWidth;
+
+    note.classList.add("note-animation");
+
+    jar.classList.add("jar-shake");
+
+    createHearts(event,jar);
+
+}
+
+/* FLOATING HEART EFFECT */
+
+function createHearts(event,element) {
+
+    const rect = element.getBoundingClientRect();
+
+    const x = event && event.detail > 0
+        ? event.clientX
+        : rect.left + rect.width / 2;
+
+    const y = event && event.detail > 0
+        ? event.clientY
+        : rect.top + rect.height / 2;
+
+    for(let i = 0; i < 6; i++) {
+
+        const heart = document.createElement("span");
+
+        heart.className = "floating-heart";
+
+        heart.textContent = i % 2 === 0 ? "♡" : "♥";
+
+        heart.setAttribute("aria-hidden","true");
+
+        heart.style.left =
+            x + Math.random() * 80 - 40 + "px";
+
+        heart.style.top =
+            y + Math.random() * 30 - 15 + "px";
+
+        heart.style.animationDelay =
+            i * .07 + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+
+            heart.remove();
+
+        },1800);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
